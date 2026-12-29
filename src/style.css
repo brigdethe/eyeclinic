@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f7f4;
+  color: #161615;
+  font:
+    14px -apple-system,
+    BlinkMacSystemFont,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+}
+main {
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+}
+.preview {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 100%;
+}
+.wave-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.perf-readout {
+  position: fixed;
+  z-index: 10;
+  top: calc(8px + env(safe-area-inset-top));
+  left: 8px;
+  max-width: calc(100% - 16px);
+  padding: 6px 8px;
+  border-radius: 6px;
+  color: white;
+  background: #161615e6;
+  font: 10px/1.45 ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  white-space: pre-wrap;
+  pointer-events: none;
+}
+.intro-mark {
+  z-index: 1;
+  position: absolute;
+  /* 336 source units of visible eye inside a padded 480-unit rotation box. */
+  width: min(142.857px, 90vw, 90dvh);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  overflow: hidden;
+  pointer-events: none;
+  /* The actual comet paths morph into the barrier; the SVG never fades. */
+  animation-play-state: paused;
+}
+.intro-comet {
+  /* Root-space pivot; artwork translation stays inside each rotating group. */
+  transform-box: view-box;
+  transform-origin: 240px 240px;
+  animation-play-state: inherit;
+}
+@media (min-width: 768px) {
+  .intro-mark { width: min(171.429px, 90vw, 90dvh); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-mark, .intro-comet { animation: none; }
+}
+header {
+  position: absolute;
+  top: calc(22px + env(safe-area-inset-top));
+  left: clamp(18px, 3vw, 48px);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -1.2px;
+  background: #f7f7f4;
+  box-shadow: 0 0 14px 8px #f7f7f4;
+}
+section {
+  position: absolute;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  width: min(370px, 100% - 28px);
+  background: white;
+  border-radius: 32px;
+  box-shadow:
+    0 6px 26px #0001,
+    0 1px 4px #0001;
+  padding: 8px;
+}
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: transparent;
+  min-height: 46px;
+  min-width: 44px;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+button:active {
+  opacity: 0.6;
+}
+footer,
+nav,
+.direction,
+label {
+  display: flex;
+  align-items: center;
+}
+footer {
+  gap: 6px;
+}
+footer button {
+  width: 48px;
+  height: 48px;
+}
+.expand {
+  flex: 1;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.35px;
+}
+.expand:after {
+  content: '';
+  height: 23px;
+  background: #ddd;
+  width: 1px;
+  margin-left: auto;
+}
+.expand svg:last-child {
+  margin-left: auto;
+}
+.expand svg:first-child {
+  margin-left: 6px;
+}
+.play,
+[aria-pressed='true'] {
+  background: #191918;
+  color: white;
+}
+.editor {
+  padding: 6px 10px 12px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 7px;
+  max-height: 60dvh;
+  overflow: auto;
+}
+nav {
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+label {
+  height: 44px;
+  font-size: 13px;
+}
+input {
+  flex: 1;
+  min-width: 0;
+  width: 0;
+  margin: 0 10px;
+  height: 44px;
+  accent-color: #222;
+}
+span {
+  width: 51px;
+  text-align: right;
+  color: #666;
+  font-variant-numeric: tabular-nums;
+}
+.direction {
+  gap: 4px;
+}
+.direction button {
+  width: 28%;
+}
+.direction button:first-child {
+  margin-left: auto;
+}
+@media (max-width: 340px) {
+  .editor {
+    padding-inline: 2px;
+  }
+  .expand {
+    gap: 4px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Local environment and agent credentials
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+*.log
