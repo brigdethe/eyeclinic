@@ -1,26 +1,20 @@
 {
-  "name": "morrow-optometry-local",
+  "name": "kountry-eyecare",
   "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
-    "build": "npm run build:baseline && npm run build:authoring && npm run build:kountry",
-    "verify": "python3 scripts/verify.py && node scripts/test_local.mjs",
-    "serve": "python3 scripts/serve.py",
-    "typecheck": "tsc --noEmit -p authoring/tsconfig.json",
-    "build:authoring": "tsc -p authoring/tsconfig.json && vite build --config authoring/vite.config.mjs",
-    "verify:authoring": "node scripts/verify_authoring.mjs",
-    "parity:desktop": "node scripts/parity-desktop.mjs",
-    "parity:mobile": "node scripts/parity-mobile.mjs",
-    "build:integrated": "npm run build:authoring && python3 scripts/integrate_authoring.py",
-    "build:baseline": "python3 scripts/build.py",
-    "build:kountry": "python3 scripts/build_kountry.py",
-    "verify:kountry": "node scripts/verify_kountry_browser.mjs"
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "serve": "vite preview",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/pngjs": "^6.0.5",
     "@types/react": "^18.3.33",
     "@types/react-dom": "^18.3.7",
-    "playwright": "^1.66.1",
-    "pngjs": "^7.0.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   }
