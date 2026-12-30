@@ -1,0 +1,200 @@
+{
+  "0": {
+    "__map__": [
+      [
+        "{\"from\":\"f0b63de8-6a85-4f3b-8ac7-4a52df2483b0\",\"limit\":{\"type\":\"LiteralValue\",\"value\":5001},\"orderBy\":[{\"collection\":\"RcP9JqrID\",\"name\":\"Mf3Cya1uG\",\"type\":\"Identifier\"}],\"select\":[{\"collection\":\"RcP9JqrID\",\"name\":\"qIrGu36Sf\",\"type\":\"Identifier\"},{\"collection\":\"RcP9JqrID\",\"name\":\"NOGVpbadC\",\"type\":\"Identifier\"},{\"collection\":\"RcP9JqrID\",\"name\":\"mQxS5rIof\",\"type\":\"Identifier\"},{\"collection\":\"RcP9JqrID\",\"name\":\"i1HeqXY9d\",\"type\":\"Identifier\"},{\"collection\":\"RcP9JqrID\",\"name\":\"QHQk0wIfW\",\"type\":\"Identifier\"},{\"collection\":\"RcP9JqrID\",\"name\":\"id\",\"type\":\"Identifier\"}]}default",
+        [
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "FPgYHhMcb"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/ITAy2bggaZndTgVGEXc5Z7aMDc.jpg?width=736&height=981",
+                "srcSet": "https://framerusercontent.com/images/ITAy2bggaZndTgVGEXc5Z7aMDc.jpg?width=736&height=981 736w",
+                "pixelWidth": 736,
+                "pixelHeight": 981
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Soft round"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Round tortoiseshell frames and a blue denim shirt."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "soft-round"
+            },
+            "id": {
+              "type": "string",
+              "value": "QZz3c1FXp"
+            }
+          },
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "GVyOHdnsy"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?width=736&height=736",
+                "srcSet": "https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?scale-down-to=512&width=736&height=736 512w,https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?width=736&height=736 736w",
+                "pixelWidth": 736,
+                "pixelHeight": 736
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Defined square"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Smiling man wearing bold square black frames."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "defined-square"
+            },
+            "id": {
+              "type": "string",
+              "value": "kVJyqgZD8"
+            }
+          },
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "FPgYHhMcb"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?width=736&height=736",
+                "srcSet": "https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?scale-down-to=512&width=736&height=736 512w,https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?width=736&height=736 736w",
+                "pixelWidth": 736,
+                "pixelHeight": 736
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Fine metal"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Fine gold metal glasses with a softly rounded square shape."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "fine-metal"
+            },
+            "id": {
+              "type": "string",
+              "value": "brGEeWWxs"
+            }
+          },
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "GVyOHdnsy"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/Jb7vOX3tSml5VRXGKKIvUI5M8k.jpg?width=700&height=933",
+                "srcSet": "https://framerusercontent.com/images/Jb7vOX3tSml5VRXGKKIvUI5M8k.jpg?width=700&height=933 700w",
+                "pixelWidth": 700,
+                "pixelHeight": 933
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Everyday acetate"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Transparent rose acetate frames worn with a green knit."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "everyday-acetate"
+            },
+            "id": {
+              "type": "string",
+              "value": "Ial9BBf5L"
+            }
+          },
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "FPgYHhMcb"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/DcixPfFIZTFIFOybZTXerepOw.jpg?width=700&height=875",
+                "srcSet": "https://framerusercontent.com/images/DcixPfFIZTFIFOybZTXerepOw.jpg?width=700&height=875 700w",
+                "pixelWidth": 700,
+                "pixelHeight": 875
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Quiet colour"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Fine round bronze glasses worn with a muted green shirt."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "quiet-colour"
+            },
+            "id": {
+              "type": "string",
+              "value": "KwKEs6jHo"
+            }
+          },
+          {
+            "qIrGu36Sf": {
+              "type": "enum",
+              "value": "GVyOHdnsy"
+            },
+            "NOGVpbadC": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/34j87Vk7SMXMumMpR1UlxAyNbw.jpg?width=474&height=671",
+                "srcSet": "https://framerusercontent.com/images/34j87Vk7SMXMumMpR1UlxAyNbw.jpg?width=474&height=671 474w",
+                "pixelWidth": 474,
+                "pixelHeight": 671
+              }
+            },
+            "mQxS5rIof": {
+              "type": "string",
+              "value": "Sun-ready"
+            },
+            "i1HeqXY9d": {
+              "type": "string",
+              "value": "Bold square sunglasses against a muted blue background."
+            },
+            "QHQk0wIfW": {
+              "type": "string",
+              "value": "sun-ready"
+            },
+            "id": {
+              "type": "string",
+              "value": "VSBZucCai"
+            }
+          }
+        ]
+      ]
+    ]
+  },
+  "1": {
+    "__map__": []
+  }
+}

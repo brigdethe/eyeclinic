@@ -1,0 +1,4160 @@
+{
+  "runCommand": "PARITY_EXTRA_WAIT=5000 PARITY_FOCUS=1 PARITY_FOCUS_NAME=settled PARITY_CASES='[{\"route\":\"/thank-you\",\"width\":1440},{\"route\":\"/eyewear\",\"width\":810}]' node scripts/parity-desktop.mjs",
+  "started": "2026-12-29T23:54:16.175Z",
+  "viewportHeights": 900,
+  "pixelThreshold": 8,
+  "cases": [
+    {
+      "route": "/thank-you",
+      "width": 1440,
+      "height": 900,
+      "original": {
+        "status": 200,
+        "metrics": {
+          "title": "Request response | Morrow Optometry",
+          "heading": "That is how an appointment request works.",
+          "scrollWidth": 1440,
+          "scrollHeight": 2212,
+          "fonts": "loaded",
+          "images": [
+            {
+              "loaded": true,
+              "width": 1360,
+              "height": 630
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 24,
+            "width": 1440,
+            "height": 72,
+            "top": 24,
+            "right": 1440,
+            "bottom": 96,
+            "left": 0
+          },
+          "footer": {
+            "x": 0,
+            "y": 1438.0625,
+            "width": 1440,
+            "height": 773.8125,
+            "top": 1438.0625,
+            "right": 1440,
+            "bottom": 2211.875,
+            "left": 0
+          }
+        },
+        "details": {
+          "headings": [
+            {
+              "tag": "H1",
+              "text": "That is how an appointment request works.",
+              "rect": {
+                "x": 40,
+                "y": 141,
+                "width": 488,
+                "height": 215.0625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "71.68px",
+                "letterSpacing": "-1.28px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Make time for your eyes.",
+              "rect": {
+                "x": 104,
+                "y": 745.609375,
+                "width": 700,
+                "height": 190.09375
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "88px",
+                "fontWeight": "600",
+                "lineHeight": "95.04px",
+                "letterSpacing": "-3.08px",
+                "color": "rgb(255, 255, 255)"
+              }
+            }
+          ],
+          "sampleFonts": [
+            {
+              "tag": "BODY",
+              "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "NAV",
+              "text": "Eye careEyewearOur practiceFeesVisit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Eye care",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Eye care",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Eyewear",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Eyewear",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Our practice",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Our practice",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Fees",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Fees",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Demo response",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Back to home",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Back to home",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "DEMO CONFIRMATION",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Morrow is a fictional practice. No request has been sent and no appoin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Start with an eye exam, ask about a specific concern or come in to fin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            }
+          ],
+          "fontFaces": [
+            {
+              "family": "Manrope",
+              "weight": "600",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "700",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "400",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "500",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "800",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Manrope Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "error"
+            },
+            {
+              "family": "Inter Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "unloaded"
+            }
+          ],
+          "visibleImages": [
+            {
+              "alt": "",
+              "rect": {
+                "x": 40,
+                "y": 628.0625,
+                "width": 1360,
+                "height": 630
+              },
+              "naturalWidth": 1360,
+              "naturalHeight": 764
+            }
+          ],
+          "landmarks": [
+            {
+              "tag": "HEADER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 24,
+                "width": 1440,
+                "height": 72
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 205.28125,
+                "y": 38,
+                "width": 892.71875,
+                "height": 44
+              }
+            },
+            {
+              "tag": "MAIN",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 528.0625
+              }
+            },
+            {
+              "tag": "FOOTER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 1438.0625,
+                "width": 1440,
+                "height": 773.8125
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 40,
+                "y": 2142.875,
+                "width": 1360,
+                "height": 45
+              }
+            }
+          ],
+          "links": [
+            {
+              "text": "morrow",
+              "href": "./"
+            },
+            {
+              "text": "Eye care",
+              "href": "./eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "./eyewear"
+            },
+            {
+              "text": "Our practice",
+              "href": "./practice"
+            },
+            {
+              "text": "Fees",
+              "href": "./fees"
+            },
+            {
+              "text": "Visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "./visit"
+            },
+            {
+              "text": "Back to home",
+              "href": "./"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "./visit"
+            },
+            {
+              "text": "View fees",
+              "href": "./fees"
+            },
+            {
+              "text": "Visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Accessibility",
+              "href": "./accessibility"
+            },
+            {
+              "text": "Eye care",
+              "href": "./eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "./eyewear"
+            },
+            {
+              "text": "Fees",
+              "href": "./fees"
+            },
+            {
+              "text": "Our practice",
+              "href": "./practice"
+            },
+            {
+              "text": "Journal",
+              "href": "./journal"
+            },
+            {
+              "text": "Book a visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Privacy",
+              "href": "./privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "./terms"
+            },
+            {
+              "text": "Accessibility",
+              "href": "./accessibility"
+            },
+            {
+              "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+              "href": "https://www.framer.com"
+            }
+          ]
+        },
+        "errors": [],
+        "blocked": [
+          "https://events.framer.com/script?v=2",
+          "https://framer.com/edit/init.mjs"
+        ],
+        "animationDiagnostics": {
+          "activeAnimations": [
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-18if4fl-container\" data-framer-appear-id=\"18if4fl\" data-framer-layout-hint-center-x=\"true\" data-framer-name=\"Header\" name=\"Header\" style=\"opacity: 1; transform: translateX(-50%); wi"
+            }
+          ],
+          "points": [
+            {
+              "x": 110,
+              "y": 763,
+              "ancestors": [
+                {
+                  "tag": "H2",
+                  "name": null,
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": ""
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Invitation Heading",
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Desktop",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Appointment CTA",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 30,
+              "y": 25,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "HEADER",
+                  "name": "Desktop",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Header",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -720, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Demo confirmation",
+                  "text": "Demo responseThat is how an appointment request works.Back to homeDEMO CONFIRMAT",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "MAIN",
+                  "name": "Main",
+                  "text": "Demo responseThat is how an appointment request works.Back to homeDEMO CONFIRMAT",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointmenthtml body { back",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4d88); }mor",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "BODY",
+                  "name": null,
+                  "text": "\n\t\n\t\n    \n    \n\t\n\t:root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 700,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "H2",
+                  "name": null,
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": ""
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Invitation Heading",
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Desktop",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Appointment CTA",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 1300,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Logo",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -6, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -59.5, -8)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Backdrop",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "A",
+                  "name": "Light",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            }
+          ]
+        },
+        "screenshot": "1440-thank-you-original.png"
+      },
+      "working": {
+        "status": 200,
+        "metrics": {
+          "title": "Request response | Morrow Optometry",
+          "heading": "That is how an appointment request works.",
+          "scrollWidth": 1440,
+          "scrollHeight": 2212,
+          "fonts": "loaded",
+          "images": [
+            {
+              "loaded": true,
+              "width": 1360,
+              "height": 630
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 24,
+            "width": 1440,
+            "height": 72,
+            "top": 24,
+            "right": 1440,
+            "bottom": 96,
+            "left": 0
+          },
+          "footer": {
+            "x": 0,
+            "y": 1438.0625,
+            "width": 1440,
+            "height": 773.8125,
+            "top": 1438.0625,
+            "right": 1440,
+            "bottom": 2211.875,
+            "left": 0
+          }
+        },
+        "details": {
+          "headings": [
+            {
+              "tag": "H1",
+              "text": "That is how an appointment request works.",
+              "rect": {
+                "x": 40,
+                "y": 141,
+                "width": 488,
+                "height": 215.0625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "71.68px",
+                "letterSpacing": "-1.28px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Make time for your eyes.",
+              "rect": {
+                "x": 104,
+                "y": 745.609375,
+                "width": 700,
+                "height": 190.09375
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "88px",
+                "fontWeight": "600",
+                "lineHeight": "95.04px",
+                "letterSpacing": "-3.08px",
+                "color": "rgb(255, 255, 255)"
+              }
+            }
+          ],
+          "sampleFonts": [
+            {
+              "tag": "BODY",
+              "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "NAV",
+              "text": "Eye careEyewearOur practiceFeesVisit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Eye care",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Eye care",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Eyewear",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Eyewear",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Our practice",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Our practice",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Fees",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Fees",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Demo response",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Back to home",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Back to home",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "DEMO CONFIRMATION",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Morrow is a fictional practice. No request has been sent and no appoin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Start with an eye exam, ask about a specific concern or come in to fin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            }
+          ],
+          "fontFaces": [
+            {
+              "family": "Manrope",
+              "weight": "600",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "700",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "400",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "500",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "800",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Manrope Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "error"
+            },
+            {
+              "family": "Inter Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "unloaded"
+            }
+          ],
+          "visibleImages": [
+            {
+              "alt": "",
+              "rect": {
+                "x": 40,
+                "y": 628.0625,
+                "width": 1360,
+                "height": 630
+              },
+              "naturalWidth": 1360,
+              "naturalHeight": 764
+            }
+          ],
+          "landmarks": [
+            {
+              "tag": "HEADER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 24,
+                "width": 1440,
+                "height": 72
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 205.28125,
+                "y": 38,
+                "width": 892.71875,
+                "height": 44
+              }
+            },
+            {
+              "tag": "MAIN",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 528.0625
+              }
+            },
+            {
+              "tag": "FOOTER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 1438.0625,
+                "width": 1440,
+                "height": 773.8125
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 40,
+                "y": 2142.875,
+                "width": 1360,
+                "height": 45
+              }
+            }
+          ],
+          "links": [
+            {
+              "text": "morrow",
+              "href": "/"
+            },
+            {
+              "text": "Eye care",
+              "href": "/eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "/eyewear"
+            },
+            {
+              "text": "Our practice",
+              "href": "/practice"
+            },
+            {
+              "text": "Fees",
+              "href": "/fees"
+            },
+            {
+              "text": "Visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "/visit"
+            },
+            {
+              "text": "Back to home",
+              "href": "/"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "/visit"
+            },
+            {
+              "text": "View fees",
+              "href": "/fees"
+            },
+            {
+              "text": "Visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Accessibility",
+              "href": "/accessibility"
+            },
+            {
+              "text": "Eye care",
+              "href": "/eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "/eyewear"
+            },
+            {
+              "text": "Fees",
+              "href": "/fees"
+            },
+            {
+              "text": "Our practice",
+              "href": "/practice"
+            },
+            {
+              "text": "Journal",
+              "href": "/journal"
+            },
+            {
+              "text": "Book a visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Privacy",
+              "href": "/privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "/terms"
+            },
+            {
+              "text": "Accessibility",
+              "href": "/accessibility"
+            },
+            {
+              "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+              "href": "https://www.framer.com"
+            }
+          ]
+        },
+        "errors": [],
+        "blocked": [],
+        "animationDiagnostics": {
+          "activeAnimations": [
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-18if4fl-container\" data-framer-appear-id=\"18if4fl\" data-framer-layout-hint-center-x=\"true\" data-framer-name=\"Header\" name=\"Header\" style=\"opacity: 1; transform: translateX(-50%); wi"
+            }
+          ],
+          "points": [
+            {
+              "x": 110,
+              "y": 763,
+              "ancestors": [
+                {
+                  "tag": "H2",
+                  "name": null,
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": ""
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Invitation Heading",
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Desktop",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Appointment CTA",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 30,
+              "y": 25,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "HEADER",
+                  "name": "Desktop",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Header",
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointment",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -720, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Demo confirmation",
+                  "text": "Demo responseThat is how an appointment request works.Back to homeDEMO CONFIRMAT",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "MAIN",
+                  "name": "Main",
+                  "text": "Demo responseThat is how an appointment request works.Back to homeDEMO CONFIRMAT",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "morrowEye careEyewearOur practiceFeesVisitRequest an appointmenthtml body { back",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4d88); }mor",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "BODY",
+                  "name": null,
+                  "text": "\n\t\n\t\n    \n    \n\t\n\t:root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 700,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "H2",
+                  "name": null,
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": ""
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Invitation Heading",
+                  "text": "Make time for your eyes.",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Desktop",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Appointment CTA",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 1300,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Logo",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -6, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -59.5, -8)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Backdrop",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "A",
+                  "name": "Light",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Dark Invitation",
+                  "text": "Make time for your eyes.Start with an eye exam, ask about a specific concern or ",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            }
+          ]
+        },
+        "screenshot": "1440-thank-you-working.png"
+      },
+      "pixelDiff": {
+        "pixels": 1296000,
+        "differentPixels": 0,
+        "differentRatio": 0,
+        "maxChannelDifference": 0,
+        "bounds": null
+      },
+      "checks": {
+        "status": true,
+        "metrics": true,
+        "headings": true,
+        "fonts": true,
+        "fontFaces": true,
+        "visibleImages": true,
+        "landmarks": true
+      }
+    },
+    {
+      "route": "/eyewear",
+      "width": 810,
+      "height": 900,
+      "original": {
+        "status": 200,
+        "metrics": {
+          "title": "Eyewear & Frame Fitting | Morrow Optometry",
+          "heading": "A good pair starts with a good fit.",
+          "scrollWidth": 810,
+          "scrollHeight": 7534,
+          "fonts": "loaded",
+          "images": [
+            {
+              "loaded": true,
+              "width": 762,
+              "height": 852
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 24,
+            "width": 810,
+            "height": 68,
+            "top": 24,
+            "right": 810,
+            "bottom": 92,
+            "left": 0
+          },
+          "footer": {
+            "x": 0,
+            "y": 6679.640625,
+            "width": 810,
+            "height": 854.8125,
+            "top": 6679.640625,
+            "right": 810,
+            "bottom": 7534.453125,
+            "left": 0
+          }
+        },
+        "details": {
+          "headings": [
+            {
+              "tag": "H1",
+              "text": "A good pair starts with a good fit.",
+              "rect": {
+                "x": 54,
+                "y": 483.4375,
+                "width": 702,
+                "height": 130.5625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "65.28px",
+                "letterSpacing": "-1.92px",
+                "color": "rgb(247, 249, 246)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Different shapes. Your point of view.",
+              "rect": {
+                "x": 30,
+                "y": 1060,
+                "width": 620,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Soft round",
+              "rect": {
+                "x": 66.703125,
+                "y": 1426.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Defined square",
+              "rect": {
+                "x": 449.703125,
+                "y": 1809.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Fine metal",
+              "rect": {
+                "x": 66.703125,
+                "y": 2192.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Everyday acetate",
+              "rect": {
+                "x": 449.703125,
+                "y": 2551.515625,
+                "width": 293.59375,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Quiet colour",
+              "rect": {
+                "x": 66.703125,
+                "y": 2958.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Sun-ready",
+              "rect": {
+                "x": 449.703125,
+                "y": 3341.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "The detail you feel all day.",
+              "rect": {
+                "x": 90,
+                "y": 3768.21875,
+                "width": 480,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Your bridge. Your temples. Your point of view.",
+              "rect": {
+                "x": 90,
+                "y": 3964.140625,
+                "width": 420,
+                "height": 65
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "lineHeight": "32.5px",
+                "letterSpacing": "-0.52px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Start with what your day asks of you.",
+              "rect": {
+                "x": 90,
+                "y": 4969.140625,
+                "width": 480,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Come back when the fit needs a little attention.",
+              "rect": {
+                "x": 30,
+                "y": 5487.171875,
+                "width": 750,
+                "height": 116.46875
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "52px",
+                "fontWeight": "600",
+                "lineHeight": "58.24px",
+                "letterSpacing": "-1.04px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Make time for your eyes.",
+              "rect": {
+                "x": 70,
+                "y": 6113.109375,
+                "width": 670,
+                "height": 138.25
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "69.12px",
+                "letterSpacing": "-2.24px",
+                "color": "rgb(255, 255, 255)"
+              }
+            }
+          ],
+          "sampleFonts": [
+            {
+              "tag": "BODY",
+              "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "BUTTON",
+              "text": "Menu",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Menu",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Try shapes, feel the difference and find glasses that belong in your e",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "20px",
+                "fontWeight": "400",
+                "lineHeight": "30px",
+                "letterSpacing": "normal",
+                "color": "rgb(247, 249, 246)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Find your frames",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Find your frames",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "A few directions to try. The right pair is the one that feels like you",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "How a frame sits on your bridge, the width at your temples and the pos",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Reading, driving, screens and time outdoors place different demands on",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Explore lens choices",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Explore lens choices",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Glasses can loosen with daily wear. Ask us about adjustments and care,",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "20px",
+                "fontWeight": "400",
+                "lineHeight": "30px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Plan your visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Plan your visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(221, 238, 131)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Start with an eye exam, ask about a specific concern or come in to fin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "View fees",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "View fees",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "An appointment request is not a confirmed booking.",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Your visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            }
+          ],
+          "fontFaces": [
+            {
+              "family": "Manrope",
+              "weight": "600",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "700",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "400",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "500",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "800",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Manrope Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "error"
+            },
+            {
+              "family": "Inter Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "unloaded"
+            }
+          ],
+          "visibleImages": [
+            {
+              "alt": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+              "rect": {
+                "x": 24,
+                "y": 24,
+                "width": 762,
+                "height": 852
+              },
+              "naturalWidth": 762,
+              "naturalHeight": 428
+            }
+          ],
+          "landmarks": [
+            {
+              "tag": "HEADER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 24,
+                "width": 810,
+                "height": 68
+              }
+            },
+            {
+              "tag": "MAIN",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 810,
+                "height": 5809.640625
+              }
+            },
+            {
+              "tag": "FOOTER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 6679.640625,
+                "width": 810,
+                "height": 854.8125
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 30,
+                "y": 7441.453125,
+                "width": 750,
+                "height": 45
+              }
+            }
+          ],
+          "links": [
+            {
+              "text": "morrow",
+              "href": "./"
+            },
+            {
+              "text": "Find your frames",
+              "href": "./visit"
+            },
+            {
+              "text": "Explore lens choices",
+              "href": "./visit"
+            },
+            {
+              "text": "Plan your visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "./visit"
+            },
+            {
+              "text": "View fees",
+              "href": "./fees"
+            },
+            {
+              "text": "Visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Accessibility",
+              "href": "./accessibility"
+            },
+            {
+              "text": "Eye care",
+              "href": "./eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "./eyewear"
+            },
+            {
+              "text": "Fees",
+              "href": "./fees"
+            },
+            {
+              "text": "Our practice",
+              "href": "./practice"
+            },
+            {
+              "text": "Journal",
+              "href": "./journal"
+            },
+            {
+              "text": "Book a visit",
+              "href": "./visit"
+            },
+            {
+              "text": "Privacy",
+              "href": "./privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "./terms"
+            },
+            {
+              "text": "Accessibility",
+              "href": "./accessibility"
+            },
+            {
+              "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+              "href": "https://www.framer.com"
+            }
+          ]
+        },
+        "errors": [],
+        "blocked": [
+          "https://events.framer.com/script?v=2",
+          "https://framer.com/edit/init.mjs"
+        ],
+        "animationDiagnostics": {
+          "activeAnimations": [
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-18if4fl-container\" data-framer-appear-id=\"18if4fl\" data-framer-layout-hint-center-x=\"true\" data-framer-name=\"Header\" name=\"Header\" style=\"opacity: 1; transform: translateX(-50%); wi"
+            },
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-lz0sxl\" data-framer-appear-id=\"lz0sxl\" data-framer-name=\"Opening Statement\" style=\"opacity: 1; transform: none; will-change: transform;\"><div class=\"framer-4y9bwo\" data-framer-name="
+            },
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-1xe4o8l\" data-framer-appear-id=\"1xe4o8l\" data-framer-name=\"Laughing white-haired man wearing clear sunglasses and a pink hooded top.\" style=\"opacity: 1; transform: none; will-change"
+            }
+          ],
+          "points": [
+            {
+              "x": 110,
+              "y": 763,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Opening Statement",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Overlay",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "IMG",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Hero Photograph Window",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Eyewear Introduction",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 30,
+              "y": 25,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "HEADER",
+                  "name": "Tablet Closed",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Header",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -405, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Eyewear Introduction",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "MAIN",
+                  "name": "Main",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Menumorrowhtml body { background: rgb(255, 255, 255); }A good pair starts with a",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4d88); }Men",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 700,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Text",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -59.5, -8)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Backdrop",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "A",
+                  "name": "Light",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Overlay",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "IMG",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 1300,
+              "y": 860,
+              "ancestors": []
+            }
+          ]
+        },
+        "screenshot": "810-eyewear-original.png"
+      },
+      "working": {
+        "status": 200,
+        "metrics": {
+          "title": "Eyewear & Frame Fitting | Morrow Optometry",
+          "heading": "A good pair starts with a good fit.",
+          "scrollWidth": 810,
+          "scrollHeight": 7534,
+          "fonts": "loaded",
+          "images": [
+            {
+              "loaded": true,
+              "width": 762,
+              "height": 852
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 24,
+            "width": 810,
+            "height": 68,
+            "top": 24,
+            "right": 810,
+            "bottom": 92,
+            "left": 0
+          },
+          "footer": {
+            "x": 0,
+            "y": 6679.640625,
+            "width": 810,
+            "height": 854.8125,
+            "top": 6679.640625,
+            "right": 810,
+            "bottom": 7534.453125,
+            "left": 0
+          }
+        },
+        "details": {
+          "headings": [
+            {
+              "tag": "H1",
+              "text": "A good pair starts with a good fit.",
+              "rect": {
+                "x": 54,
+                "y": 483.4375,
+                "width": 702,
+                "height": 130.5625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "65.28px",
+                "letterSpacing": "-1.92px",
+                "color": "rgb(247, 249, 246)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Different shapes. Your point of view.",
+              "rect": {
+                "x": 30,
+                "y": 1060,
+                "width": 620,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Soft round",
+              "rect": {
+                "x": 66.703125,
+                "y": 1426.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Defined square",
+              "rect": {
+                "x": 449.703125,
+                "y": 1809.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Fine metal",
+              "rect": {
+                "x": 66.703125,
+                "y": 2192.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Everyday acetate",
+              "rect": {
+                "x": 449.703125,
+                "y": 2551.515625,
+                "width": 293.59375,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Quiet colour",
+              "rect": {
+                "x": 66.703125,
+                "y": 2958.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Sun-ready",
+              "rect": {
+                "x": 449.703125,
+                "y": 3341.109375,
+                "width": 293.59375,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "The detail you feel all day.",
+              "rect": {
+                "x": 90,
+                "y": 3768.21875,
+                "width": 480,
+                "height": 47.203125
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H3",
+              "text": "Your bridge. Your temples. Your point of view.",
+              "rect": {
+                "x": 90,
+                "y": 3964.140625,
+                "width": 420,
+                "height": 65
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "26px",
+                "fontWeight": "600",
+                "lineHeight": "32.5px",
+                "letterSpacing": "-0.52px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Start with what your day asks of you.",
+              "rect": {
+                "x": 90,
+                "y": 4969.140625,
+                "width": 480,
+                "height": 94.40625
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "40px",
+                "fontWeight": "600",
+                "lineHeight": "47.2px",
+                "letterSpacing": "-0.8px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Come back when the fit needs a little attention.",
+              "rect": {
+                "x": 30,
+                "y": 5487.171875,
+                "width": 750,
+                "height": 116.46875
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "52px",
+                "fontWeight": "600",
+                "lineHeight": "58.24px",
+                "letterSpacing": "-1.04px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "H2",
+              "text": "Make time for your eyes.",
+              "rect": {
+                "x": 70,
+                "y": 6113.109375,
+                "width": 670,
+                "height": 138.25
+              },
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "64px",
+                "fontWeight": "600",
+                "lineHeight": "69.12px",
+                "letterSpacing": "-2.24px",
+                "color": "rgb(255, 255, 255)"
+              }
+            }
+          ],
+          "sampleFonts": [
+            {
+              "tag": "BODY",
+              "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "BUTTON",
+              "text": "Menu",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 0)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Menu",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "morrow",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "32px",
+                "letterSpacing": "-1.12px",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Try shapes, feel the difference and find glasses that belong in your e",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "20px",
+                "fontWeight": "400",
+                "lineHeight": "30px",
+                "letterSpacing": "normal",
+                "color": "rgb(247, 249, 246)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Find your frames",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Find your frames",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "A few directions to try. The right pair is the one that feels like you",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "How a frame sits on your bridge, the width at your temples and the pos",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Reading, driving, screens and time outdoors place different demands on",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Explore lens choices",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Explore lens choices",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Glasses can loosen with daily wear. Ask us about adjustments and care,",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "20px",
+                "fontWeight": "400",
+                "lineHeight": "30px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Plan your visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Plan your visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(221, 238, 131)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Start with an eye exam, ask about a specific concern or come in to fin",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "27.9px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Request an appointment",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "View fees",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "View fees",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "20px",
+                "letterSpacing": "normal",
+                "color": "rgb(32, 37, 34)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "An appointment request is not a confirmed booking.",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(255, 255, 255)"
+              }
+            },
+            {
+              "tag": "P",
+              "text": "Your visit",
+              "style": {
+                "fontFamily": "Manrope, \"Manrope Placeholder\", sans-serif",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "lineHeight": "21px",
+                "letterSpacing": "normal",
+                "color": "rgb(89, 97, 91)"
+              }
+            },
+            {
+              "tag": "A",
+              "text": "Visit",
+              "style": {
+                "fontFamily": "sans-serif",
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "normal",
+                "letterSpacing": "normal",
+                "color": "rgb(0, 0, 238)"
+              }
+            }
+          ],
+          "fontFaces": [
+            {
+              "family": "Manrope",
+              "weight": "600",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "700",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "400",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "500",
+              "style": "normal",
+              "status": "loaded"
+            },
+            {
+              "family": "Manrope",
+              "weight": "800",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Inter",
+              "weight": "400",
+              "style": "normal",
+              "status": "unloaded"
+            },
+            {
+              "family": "Manrope Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "error"
+            },
+            {
+              "family": "Inter Placeholder",
+              "weight": "normal",
+              "style": "normal",
+              "status": "unloaded"
+            }
+          ],
+          "visibleImages": [
+            {
+              "alt": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+              "rect": {
+                "x": 24,
+                "y": 24,
+                "width": 762,
+                "height": 852
+              },
+              "naturalWidth": 762,
+              "naturalHeight": 428
+            }
+          ],
+          "landmarks": [
+            {
+              "tag": "HEADER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 24,
+                "width": 810,
+                "height": 68
+              }
+            },
+            {
+              "tag": "MAIN",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 0,
+                "width": 810,
+                "height": 5809.640625
+              }
+            },
+            {
+              "tag": "FOOTER",
+              "role": null,
+              "rect": {
+                "x": 0,
+                "y": 6679.640625,
+                "width": 810,
+                "height": 854.8125
+              }
+            },
+            {
+              "tag": "NAV",
+              "role": null,
+              "rect": {
+                "x": 30,
+                "y": 7441.453125,
+                "width": 750,
+                "height": 45
+              }
+            }
+          ],
+          "links": [
+            {
+              "text": "morrow",
+              "href": "/"
+            },
+            {
+              "text": "Find your frames",
+              "href": "/visit"
+            },
+            {
+              "text": "Explore lens choices",
+              "href": "/visit"
+            },
+            {
+              "text": "Plan your visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Request an appointment",
+              "href": "/visit"
+            },
+            {
+              "text": "View fees",
+              "href": "/fees"
+            },
+            {
+              "text": "Visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Accessibility",
+              "href": "/accessibility"
+            },
+            {
+              "text": "Eye care",
+              "href": "/eye-care"
+            },
+            {
+              "text": "Eyewear",
+              "href": "/eyewear"
+            },
+            {
+              "text": "Fees",
+              "href": "/fees"
+            },
+            {
+              "text": "Our practice",
+              "href": "/practice"
+            },
+            {
+              "text": "Journal",
+              "href": "/journal"
+            },
+            {
+              "text": "Book a visit",
+              "href": "/visit"
+            },
+            {
+              "text": "Privacy",
+              "href": "/privacy"
+            },
+            {
+              "text": "Terms",
+              "href": "/terms"
+            },
+            {
+              "text": "Accessibility",
+              "href": "/accessibility"
+            },
+            {
+              "text": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+              "href": "https://www.framer.com"
+            }
+          ]
+        },
+        "errors": [],
+        "blocked": [],
+        "animationDiagnostics": {
+          "activeAnimations": [
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-18if4fl-container\" data-framer-appear-id=\"18if4fl\" data-framer-layout-hint-center-x=\"true\" data-framer-name=\"Header\" name=\"Header\" style=\"opacity: 1; transform: translateX(-50%); wi"
+            },
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-lz0sxl\" data-framer-appear-id=\"lz0sxl\" data-framer-name=\"Opening Statement\" style=\"opacity: 1; transform: none; will-change: transform;\"><div class=\"framer-4y9bwo\" data-framer-name="
+            },
+            {
+              "state": "finished",
+              "currentTime": 0.001,
+              "target": "<div class=\"framer-1xe4o8l\" data-framer-appear-id=\"1xe4o8l\" data-framer-name=\"Laughing white-haired man wearing clear sunglasses and a pink hooded top.\" style=\"opacity: 1; transform: none; will-change"
+            }
+          ],
+          "points": [
+            {
+              "x": 110,
+              "y": 763,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Opening Statement",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Overlay",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "IMG",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Hero Photograph Window",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Eyewear Introduction",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 30,
+              "y": 25,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "HEADER",
+                  "name": "Tablet Closed",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Header",
+                  "text": "Menumorrow",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -405, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content Container",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "SECTION",
+                  "name": "Eyewear Introduction",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "MAIN",
+                  "name": "Main",
+                  "text": "A good pair starts with a good fit.Try shapes, feel the difference and find glas",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "Menumorrowhtml body { background: rgb(255, 255, 255); }A good pair starts with a",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": ":root body { background: var(--token-6adf59c5-ff69-4f47-8c66-0784e9ff4d88); }Men",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 700,
+              "y": 860,
+              "ancestors": [
+                {
+                  "tag": "DIV",
+                  "name": "Text",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Content",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, -59.5, -8)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Backdrop",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "A",
+                  "name": "Light",
+                  "text": "Create a free website with Framer, the website builder loved by startups, design",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Overlay",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "IMG",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": null,
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "none",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                },
+                {
+                  "tag": "DIV",
+                  "name": "Laughing white-haired man wearing clear sunglasses and a pink hooded top.",
+                  "text": "",
+                  "opacity": "1",
+                  "transform": "matrix(1, 0, 0, 1, 0, 0)",
+                  "transition": "all",
+                  "animation": "none",
+                  "font": "12px sans-serif"
+                }
+              ]
+            },
+            {
+              "x": 1300,
+              "y": 860,
+              "ancestors": []
+            }
+          ]
+        },
+        "screenshot": "810-eyewear-working.png"
+      },
+      "pixelDiff": {
+        "pixels": 729000,
+        "differentPixels": 1245,
+        "differentRatio": 0.0017078189300411522,
+        "maxChannelDifference": 34,
+        "bounds": [
+          26,
+          25,
+          785,
+          875
+        ]
+      },
+      "checks": {
+        "status": true,
+        "metrics": true,
+        "headings": true,
+        "fonts": true,
+        "fontFaces": true,
+        "visibleImages": true,
+        "landmarks": true
+      }
+    }
+  ],
+  "completed": "2026-12-29T23:54:47.001Z",
+  "summary": {
+    "cases": 2,
+    "pixelIdentical": 1,
+    "metricMatches": 2,
+    "failures": [
+      {
+        "route": "/eyewear",
+        "width": 810,
+        "checks": {
+          "status": true,
+          "metrics": true,
+          "headings": true,
+          "fonts": true,
+          "fontFaces": true,
+          "visibleImages": true,
+          "landmarks": true
+        },
+        "pixelDiff": {
+          "pixels": 729000,
+          "differentPixels": 1245,
+          "differentRatio": 0.0017078189300411522,
+          "maxChannelDifference": 34,
+          "bounds": [
+            26,
+            25,
+            785,
+            875
+          ]
+        }
+      }
+    ]
+  }
+}

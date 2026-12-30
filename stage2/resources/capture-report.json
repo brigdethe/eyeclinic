@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-29T23:32:20.340009+00:00",
+  "coverage": {
+    "counts": {
+      "font": 12,
+      "cms-static": 5,
+      "image": 44,
+      "module": 55,
+      "sourcemap": 3,
+      "search-index": 2
+    },
+    "total_resources": 121,
+    "total_bytes": 10619528,
+    "copied_stage1": 66,
+    "fetched_stage2": 55,
+    "errors": 0,
+    "exclusions": 75,
+    "inline_data_uris": 7,
+    "source_map_references": 52,
+    "media_retrievals": 0,
+    "media_exclusions": 0,
+    "actual_media_references_found": 0,
+    "external_stylesheets": 0,
+    "exact_url_path_collision_check": "passed"
+  },
+  "errors": [],
+  "exclusions_by_category": {
+    "sourcemap": 49,
+    "namespace": 6,
+    "generic runtime placeholder": 4,
+    "navigation/documentation identifier": 9,
+    "analytics": 1,
+    "runtime URL prefix test": 2,
+    "editor": 1,
+    "CMS URL construction base": 3
+  },
+  "original_timestamp_limitation": "Stage1 did not retain exact per-request capture timestamps for copied resources. Null timestamps are explicit; batch evidence timestamps, filesystem mtimes and available original HTTP headers are recorded separately without presenting them as exact capture times.",
+  "capture_breakdown": {
+    "copied-stage1-original": {
+      "font": 2,
+      "cms-static": 5,
+      "image": 1,
+      "module": 55,
+      "sourcemap": 3
+    },
+    "fetched-stage2": {
+      "font": 10,
+      "image": 43,
+      "search-index": 2
+    }
+  },
+  "metadata_availability": {
+    "stage1_exact_request_timestamps_not_recorded": 66,
+    "stage1_final_urls_not_recorded": 11,
+    "stage1_full_response_headers_available": 34,
+    "stage2_exact_timestamps_final_urls_full_headers_recorded": 55
+  },
+  "final_url_limitation": "Eleven copied stage1 sample/CMS/map fetch records did not record final response URL. final_url is null with explicit status; exact requested URLs remain recorded.",
+  "local_hash_verification": "All121 captured files matched manifest byte count and SHA-256 in independent local read after capture."
+}

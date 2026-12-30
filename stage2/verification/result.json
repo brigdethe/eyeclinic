@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-29T23:34:44.921329+00:00",
+  "status": "pass",
+  "verification_mode": "independent offline read-only byte and static-reference audit",
+  "errors": [],
+  "warnings": [
+    {
+      "code": "stage1_metadata_limits",
+      "detail": "11 reused stage1 resource bodies have no recorded final response URL; manifests retain null plus an explanation. Original per-request timestamps and some full response headers were also unavailable and remain explicitly unasserted; byte/hash preservation is independently checked."
+    },
+    {
+      "code": "offline_static_capture_only",
+      "detail": "No browser rendering, interactions, form submission, network replay, server, ports, deployment, private APIs or captured-code execution was performed. A complete frozen file ledger does not establish a working local app."
+    },
+    {
+      "code": "computed_runtime_paths",
+      "detail": "One runtime computed dynamic import uses document link hrefs. Literal module edges and original published HTML/module bytes are covered; arbitrary computed, user-triggered, worker, WASM or future network requests are outside static scanner proof."
+    },
+    {
+      "code": "original_platform_dependencies",
+      "detail": "Original absolute URLs, analytics/editor references and backend behavior remain as source evidence. Exclusions do not recreate or activate a backend. Public CMS binary capture does not establish private CMS/admin access or local range-query compatibility."
+    },
+    {
+      "code": "scanner_scope",
+      "detail": "Independent scanner parses resource-bearing HTML attributes, srcset candidates, CSS url() patterns and literal media URLs in original route/module/CMS bytes. It is not a full JavaScript AST or browser execution trace; broad URL literals and computed endpoint classification are recorded by resource capture's scanner."
+    }
+  ],
+  "coverage": {
+    "stage1_files_checked": 254,
+    "capture_entry_count": 144,
+    "captured_response_bytes": 16358015,
+    "resource_categories": {
+      "font": 12,
+      "cms-static": 5,
+      "image": 44,
+      "module": 55,
+      "sourcemap": 3,
+      "search-index": 2
+    },
+    "excluded_exact_url_count": 75,
+    "honestly_unavailable_stage1_final_urls": [
+      "https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2",
+      "https://framerusercontent.com/cms/OtlRupMZoDJ62MCHeQj9/EdycmNslas1lJJ2cYufk/Y3PSWdst6-chunk-default-0.framercms",
+      "https://framerusercontent.com/cms/OtlRupMZoDJ62MCHeQj9/EdycmNslas1lJJ2cYufk/Y3PSWdst6-indexes-default-0.framercms",
+      "https://framerusercontent.com/cms/smbc19yXYO1n6xlcQvz8/Kl2UVDv0bzlbbpKQRQ10/spbpiPaOn-chunk-default-0.framercms",
+      "https://framerusercontent.com/cms/smbc19yXYO1n6xlcQvz8/Kl2UVDv0bzlbbpKQRQ10/spbpiPaOn-indexes-default-0.framercms",
+      "https://framerusercontent.com/cms/xqYFljtoiLZNZ3bN4Aue/aN8kqbfYyjMqO0E16JV6/E7zISQoS3-chunk-default-0.framercms",
+      "https://framerusercontent.com/images/zOuOQF0Og3OmxXq6RnmWXTMVDvg.jpg?scale-down-to=512&width=736&height=736",
+      "https://framerusercontent.com/sites/1flCWqJx731z3yjObdr2FR/MorrowRowArrows.281gxxlp.mjs.map",
+      "https://framerusercontent.com/sites/1flCWqJx731z3yjObdr2FR/MorrowSmoothScroll.CIuPaGvw.mjs.map",
+      "https://framerusercontent.com/sites/1flCWqJx731z3yjObdr2FR/script_main.CYbfar7S.mjs.map",
+      "https://framerusercontent.com/third-party-assets/fontshare/wf/6U2SGH566NSNERG6RGEV3DSNEK7DL2RF/JRDYRKMSAW2H35IWEQIPL67HAJQ35MG5/JNU3GNMUBPWW6V6JTED3S27XL5HN7NM5.woff2"
+    ],
+    "sitemap_routes": 20,
+    "html_responses_including_diagnostic_404": 21,
+    "site_discovery_documents": 2,
+    "module_exact_urls": 55,
+    "image_exact_urls": 44,
+    "font_exact_urls": 12,
+    "cms-static_exact_urls": 5,
+    "literal_module_dependency_edges": 283,
+    "literal_module_dependency_edge_exclusions": [
+      {
+        "source": "https://framerusercontent.com/sites/1flCWqJx731z3yjObdr2FR/script_main.CYbfar7S.mjs",
+        "target": "https://framer.com/edit/init.mjs",
+        "kind": "dynamic-literal",
+        "specifier": "https://framer.com/edit/init.mjs",
+        "offset": 3020,
+        "not_fetched_reason": "not an allowlisted public .mjs dependency"
+      }
+    ],
+    "source_map_urls": {
+      "total": 52,
+      "captured": 3,
+      "excluded": 49
+    },
+    "independent_reference_occurrences": 2397,
+    "byte_identical_html_inline_blocks": {
+      "inline_stylesheet_blocks": 105,
+      "inline_script_blocks": 204,
+      "inline_svg_instances": 321
+    },
+    "independent_reference_classification": {
+      "captured": 2368,
+      "explicit_exclusion": 21,
+      "inline_preserved_in_byte_identical_parent": 8
+    },
+    "unique_inventory_data_uris": 7,
+    "search_index_urls": 2,
+    "combined_and_sealed_tree": {
+      "captured_bodies": 144,
+      "body_bytes": 16358015,
+      "all_tree_files": 149,
+      "checksum_lines": 148,
+      "true_retrieval_exclusions": 51,
+      "non_request_and_delegated_references": 45,
+      "read_only": true
+    }
+  },
+  "checks": [
+    {
+      "check": "stage1_evidence_unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "capture_manifests_exist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "captured_entries_integrity_and_metadata",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "one_to_one_exact_url_path_mapping",
+      "passed": true,
+      "detail": {}
+    },
+    {
+      "check": "captured_and_excluded_sets_disjoint",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "delegated_route_references_use_original_site_origin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_exclusions_explained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "resource_status_mime_and_basic_format_checks",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "expected_20_sitemap_plus_diagnostic_route_inventory",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all_original_html_routes_captured",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "robots_and_sitemap_captured",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "routes_match_original_bytes_and_http_status",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "expected_module_coverage",
+      "passed": true,
+      "detail": {
+        "expected_count": 55,
+        "inventory_count": 55,
+        "missing": []
+      }
+    },
+    {
+      "check": "expected_image_coverage",
+      "passed": true,
+      "detail": {
+        "expected_count": 44,
+        "inventory_count": 44,
+        "missing": []
+      }
+    },
+    {
+      "check": "expected_font_coverage",
+      "passed": true,
+      "detail": {
+        "expected_count": 12,
+        "inventory_count": 12,
+        "missing": []
+      }
+    },
+    {
+      "check": "expected_cms-static_coverage",
+      "passed": true,
+      "detail": {
+        "expected_count": 5,
+        "inventory_count": 5,
+        "missing": []
+      }
+    },
+    {
+      "check": "modules_and_cms_match_original_recorded_bytes",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "literal_static_and_lazy_module_closure_or_explicit_platform_exclusion",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "computed_static_cms_url_closure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source_maps_explicitly_captured_or_excluded",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "independent_html_css_media_references_accounted",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "all_inline_data_uri_parents_preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "search_index_frontend_json_accounted",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "combined_manifest_exact_component_union",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "global_captured_urls_and_retrieval_exclusions_disjoint",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "all_component_reference_classifications_in_combined_manifest",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "true_retrieval_exclusion_scope",
+      "passed": true,
+      "detail": {
+        "sourcemap": 49,
+        "analytics": 1,
+        "editor": 1
+      }
+    },
+    {
+      "check": "combined_manifest_totals_match_body_bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_sound_bearing_media_capture",
+      "passed": true,
+      "detail": {
+        "blocked": [
+          "protected music/audio",
+          "unknown sound-bearing media",
+          "audio/video response MIME"
+        ],
+        "concrete_audio_video_references_found": 0,
+        "audio_video_bodies_retrieved": 0,
+        "note": "No concrete audio/video resource URL was observed; therefore there are no individual media exclusions to enumerate."
+      }
+    },
+    {
+      "check": "external_seal_hashes_match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "complete_frozen_tree_checksum_ledger",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "frozen_tree_read_only_and_no_symlinks",
+      "passed": true,
+      "detail": {
+        "writable": [],
+        "symlinks": [],
+        "wrong_modes": []
+      }
+    }
+  ]
+}

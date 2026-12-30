@@ -1,0 +1,96 @@
+{
+  "status": "BLOCKED",
+  "scope": "Independent mobile visual and interaction parity: site versus frozen-reference",
+  "browser_parity_tested": false,
+  "reason": "No existing headless browser or automation package found by bounded local probes.",
+  "widths_px": [
+    390,
+    809,
+    810
+  ],
+  "viewport_height_px": null,
+  "routes": [
+    "/",
+    "/404",
+    "/accessibility",
+    "/eye-care",
+    "/eye-care/childrens-eye-care",
+    "/eye-care/contact-lenses",
+    "/eye-care/dry-eye-assessments",
+    "/eye-care/eye-exams",
+    "/eye-care/myopia-consultations",
+    "/eyewear",
+    "/fees",
+    "/journal",
+    "/journal/choosing-frames-beyond-the-mirror",
+    "/journal/questions-to-ask-at-a-myopia-consultation",
+    "/journal/what-to-bring-to-your-eye-exam",
+    "/practice",
+    "/privacy",
+    "/terms",
+    "/thank-you",
+    "/visit"
+  ],
+  "route_count": 20,
+  "untested": [
+    "All direct route renders including /404",
+    "Phone menu open and close",
+    "Footer rendering and navigation",
+    "Font and image loading",
+    "Lazy content",
+    "CMS client navigation",
+    "Carousel behavior",
+    "Animations",
+    "Demo form behavior without submission"
+  ],
+  "runtime_metrics": null,
+  "screenshots": [],
+  "probes": [
+    {
+      "command": "command -v chromium chromium-browser google-chrome firefox playwright",
+      "result": "No paths; exit 1"
+    },
+    {
+      "command": "find /opt /usr/bin /home/codespace/.cache -maxdepth 5 \\( -iname '*chrome*' -o -iname '*chromium*' -o -iname '*firefox*' -o -iname '*playwright*' -o -iname '*puppeteer*' \\) -print",
+      "result": "No matches; /opt/containerd permission denied; exit 1"
+    },
+    {
+      "command": "npm root -g",
+      "result": "/usr/local/share/nvm/versions/node/v24.22.2/lib/node_modules"
+    },
+    {
+      "command": "find /usr/local/share/nvm/versions/node/v24.22.2/lib/node_modules -maxdepth 5 \\( -iname '*chrome*' -o -iname '*chromium*' -o -iname '*firefox*' -o -iname '*playwright*' -o -iname '*puppeteer*' \\) -print",
+      "result": "No matches; exit 0"
+    },
+    {
+      "command": "Node require.resolve for playwright, playwright-core, puppeteer, puppeteer-core",
+      "result": "All NOT_FOUND"
+    },
+    {
+      "command": "Python importlib.util.find_spec for playwright, selenium, pyppeteer",
+      "result": "All false"
+    }
+  ],
+  "existing_verification_scope": {
+    "inspected": [
+      "package.json",
+      "scripts/verify.py",
+      "scripts/test_local.mjs"
+    ],
+    "rerun": false,
+    "static_checks": "File references, binary/data preservation, module syntax/import paths, frozen seal",
+    "mock_checks": "CMS slicing/localization and network/submission guard with in-memory mocks; emitted Framer modules not executed",
+    "proves_browser_parity": false
+  },
+  "constraints_observed": {
+    "server_started": false,
+    "sockets_bound": false,
+    "network_requests": false,
+    "write_requests": false,
+    "form_submissions": false,
+    "installed_dependencies": false,
+    "modified_site_or_frozen": false
+  },
+  "required_completion": "Existing browser using pipe transport, virtual-origin route fulfillment from frozen/local files only, all network fallthrough and write requests blocked; execute complete pending route/viewport/interaction matrix.",
+  "caveat": "Bounded local probes are not an exhaustive filesystem inventory; /opt/containerd was unreadable."
+}

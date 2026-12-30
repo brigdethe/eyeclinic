@@ -1,0 +1,15 @@
+{
+  "stage": "1-audit-only",
+  "checked_at_utc": "2026-12-29T23:27:20.282390+00:00",
+  "counts": {
+    "json_files": 55,
+    "evidence_records_hash_checked": 134,
+    "modules_syntax_checked_without_execution": 55
+  },
+  "errors": [],
+  "javascript_syntax_errors": [],
+  "module_graph_unresolved_edges_excluding_editorbar": 0,
+  "routes_verified": 20,
+  "scope": "JSON parsing, evidence byte lengths/SHA-256, graph closure, plan links, route counts and node --check syntax parsing only. No downloaded JavaScript executed. No browser, server or TCP listener started.",
+  "runtime_parity": "not tested; browser unavailable"
+}

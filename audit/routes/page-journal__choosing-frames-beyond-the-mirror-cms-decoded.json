@@ -1,0 +1,59 @@
+{
+  "0": {
+    "__map__": [
+      [
+        "{\"from\":\"3063cd7f-8c51-485c-8087-65e1e5a7e501\",\"select\":[{\"collection\":\"eXp5Td6fK\",\"name\":\"laeaUiqQj\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"CXP_4zcXl\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"p1GghnPFd\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"Q6xE3XJj4\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"ORwl1A7qk\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"M1jmY463Z\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"JAmjKqfVo\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"HSzZmSj5j\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"dqkEDVDHl\",\"type\":\"Identifier\"}],\"where\":{\"type\":\"BinaryOperation\",\"operator\":\"==\",\"left\":{\"type\":\"TypeCast\",\"value\":{\"type\":\"Identifier\",\"name\":\"YQZfkMJEr\",\"collection\":\"eXp5Td6fK\"},\"dataType\":\"STRING\"},\"right\":{\"type\":\"LiteralValue\",\"value\":\"choosing-frames-beyond-the-mirror\"}}}default",
+        [
+          {
+            "laeaUiqQj": {
+              "type": "string",
+              "value": "Choosing frames beyond the mirror"
+            },
+            "CXP_4zcXl": {
+              "type": "string",
+              "value": "Eyewear"
+            },
+            "p1GghnPFd": {
+              "type": "string",
+              "value": "The shape you like is only one part of a pair you will enjoy wearing."
+            },
+            "Q6xE3XJj4": {
+              "type": "richtext",
+              "value": {
+                "collectionId": "3063cd7f-8c51-485c-8087-65e1e5a7e501default",
+                "pointer": "[1,[4,\"p\",{\"dir\":\"auto\"},[5,\"Start by trying more than one shape. A familiar style gives you a reference point; a different one can help you notice what you prefer.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Pay attention to how each frame feels as well as how it looks. Ask the adviser about the fit at your bridge and temples, and how it will work with your prescription.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Think about your usual day. Glasses for long hours at a desk may invite a different conversation from a pair used mainly for reading. Explain where and when you expect to wear them.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Before you decide, ask for a complete frame-and-lens quote. You should understand what is included and have time to compare your options.\"]]]"
+              }
+            },
+            "ORwl1A7qk": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?width=735&height=1105",
+                "srcSet": "https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?scale-down-to=1024&width=735&height=1105 681w,https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?width=735&height=1105 735w",
+                "pixelWidth": 735,
+                "pixelHeight": 1105
+              }
+            },
+            "M1jmY463Z": {
+              "type": "string",
+              "value": "Practice notes"
+            },
+            "JAmjKqfVo": null,
+            "HSzZmSj5j": {
+              "type": "link",
+              "value": {
+                "webPageId": "kkKQ6cjvb"
+              }
+            },
+            "dqkEDVDHl": {
+              "type": "string",
+              "value": "Explore eyewear"
+            }
+          }
+        ]
+      ]
+    ]
+  },
+  "1": {
+    "__map__": []
+  }
+}

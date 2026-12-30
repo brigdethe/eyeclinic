@@ -1,0 +1,548 @@
+{
+  "source": "Public inline framer/handover JSON, decoded as data; inferred collection names",
+  "unpublished_records": "Unknown; not observable publicly",
+  "collections": [
+    {
+      "collection_query_id": "8981fecd-45e2-4fa8-a103-ff2784cd8d23",
+      "inferred_name": "Eye-care services",
+      "records": [
+        {
+          "id": "lsl7RK6pP",
+          "fields": {
+            "RJ58wle3V": "Dry-eye assessments",
+            "fDVKWZo5h": "Make space to talk about discomfort that keeps returning.",
+            "Rv5y8Rdsw": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "dry-eye-assessments"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "lsl7RK6pP",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "EhSadHwkh": "dry-eye-assessments",
+            "QXVbdYwSo": {
+              "src": "https://framerusercontent.com/images/zZ9IHNEB8LzR6RRvabN65Fh8.jpg?width=735&height=766",
+              "srcSet": "https://framerusercontent.com/images/zZ9IHNEB8LzR6RRvabN65Fh8.jpg?width=735&height=766 735w",
+              "pixelWidth": 735,
+              "pixelHeight": 766
+            },
+            "id": "lsl7RK6pP",
+            "tezvKApTZ": "Adults seeking a non-emergency assessment of ongoing dry-eye concerns.",
+            "OzwfnL9mF": "\u00a395 initial assessment",
+            "Q2Y44hg9R": "Allow 60 minutes",
+            "qb1mjIc8L": "Products, further appointments and treatment are separate.",
+            "tays8xFlY": "If your eyes often feel dry or gritty, an assessment can help you understand what might be contributing. We talk through your symptoms, examine your eyes and explain the next step.",
+            "HGD847k0j": "An assessment, then a conversation.",
+            "klwDvXyMf": "We discuss your routine, medicines and contact lens use, alongside what you have noticed. Any care recommendations follow the assessment. Further tests or referral may be needed.",
+            "XkDR0aO8y": "Bring a list of medicines and any eye products you use. Please ask the practice directly if you are unsure whether this is the right appointment.",
+            "XmkXOW5AF": "Is this an emergency appointment?",
+            "UqXu0d9vN": "No. This service is for ongoing concerns. Use the NHS urgent-care guidance if your symptoms need urgent help.",
+            "Go_Hct0xI": "Ask about a dry-eye assessment",
+            "VUciO7yRS": {
+              "webPageId": "Iki09o_ls"
+            },
+            "ZTgriefO7": true
+          },
+          "source_paths": [
+            "/",
+            "/eye-care",
+            "/fees",
+            "/eye-care/eye-exams",
+            "/eye-care/dry-eye-assessments",
+            "/eye-care/myopia-consultations",
+            "/eye-care/childrens-eye-care",
+            "/eye-care/contact-lenses"
+          ]
+        },
+        {
+          "id": "teJ6rPcfm",
+          "fields": {
+            "RJ58wle3V": "Myopia consultations",
+            "fDVKWZo5h": "Understand short-sightedness and the options worth discussing.",
+            "Rv5y8Rdsw": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "myopia-consultations"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "teJ6rPcfm",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "EhSadHwkh": "myopia-consultations",
+            "QXVbdYwSo": {
+              "src": "https://framerusercontent.com/images/UAN1Ro9TYbrSswk5vu91ks9cS48.jpg?width=735&height=736",
+              "srcSet": "https://framerusercontent.com/images/UAN1Ro9TYbrSswk5vu91ks9cS48.jpg?width=735&height=736 735w",
+              "pixelWidth": 735,
+              "pixelHeight": 736
+            },
+            "id": "teJ6rPcfm",
+            "tezvKApTZ": "Parents seeking a consultation about a child's short-sightedness.",
+            "OzwfnL9mF": "\u00a3120 initial consultation",
+            "Q2Y44hg9R": "Allow 60 minutes",
+            "qb1mjIc8L": "Does not include glasses, contact lenses or an ongoing plan. Any proposed plan is quoted separately.",
+            "tays8xFlY": "Myopia is another name for short-sightedness. If you are concerned about changes in your child's vision, start with a conversation and an assessment.",
+            "HGD847k0j": "A plan begins with the right questions.",
+            "klwDvXyMf": "We discuss your child's history and current prescription, explain the options suitable for their needs and outline follow-up. Suitability and costs are discussed after assessment; no single approach is right for every child.",
+            "XkDR0aO8y": "Bring current glasses and previous prescriptions if you have them. Note any questions you and your child want to ask.",
+            "XmkXOW5AF": "Does this appointment commit us to a plan?",
+            "UqXu0d9vN": "No. The consultation helps you understand the options. You decide after the assessment and cost discussion.",
+            "Go_Hct0xI": "Ask about a myopia consultation",
+            "VUciO7yRS": {
+              "webPageId": "Iki09o_ls"
+            },
+            "ZTgriefO7": false
+          },
+          "source_paths": [
+            "/",
+            "/eye-care",
+            "/fees",
+            "/eye-care/eye-exams",
+            "/eye-care/dry-eye-assessments",
+            "/eye-care/myopia-consultations",
+            "/eye-care/childrens-eye-care",
+            "/eye-care/contact-lenses"
+          ]
+        },
+        {
+          "id": "XsgeNI4gw",
+          "fields": {
+            "RJ58wle3V": "Contact lenses",
+            "fDVKWZo5h": "Explore a different way to see your day.",
+            "Rv5y8Rdsw": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "contact-lenses"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "XsgeNI4gw",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "EhSadHwkh": "contact-lenses",
+            "QXVbdYwSo": {
+              "src": "https://framerusercontent.com/images/sxutN3G7ROcfTKjZJLcFkJWxDY.jpg?width=736&height=920",
+              "srcSet": "https://framerusercontent.com/images/sxutN3G7ROcfTKjZJLcFkJWxDY.jpg?width=736&height=920 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 920
+            },
+            "id": "XsgeNI4gw",
+            "tezvKApTZ": "Adults considering contact lenses or seeking a fit review.",
+            "OzwfnL9mF": "\u00a375 initial fitting appointment",
+            "Q2Y44hg9R": "Allow 60 minutes",
+            "qb1mjIc8L": "Lens supply and follow-up fees are discussed separately before proceeding.",
+            "tays8xFlY": "For work, weekends or the occasional day without glasses. We help you explore whether contact lenses are suitable and how to use them with confidence.",
+            "HGD847k0j": "Fit comes before routine.",
+            "klwDvXyMf": "We discuss what you want from lenses, assess suitability and explain the fitting process. New wearers receive guidance on handling and care before taking lenses home.",
+            "XkDR0aO8y": "Bring your glasses and current lens details if you already wear them. We will tell you before the visit whether to arrive wearing lenses.",
+            "XmkXOW5AF": "Can I try lenses if I have never worn them?",
+            "UqXu0d9vN": "Yes, you can book an initial suitability and fitting appointment. Whether lenses are suitable is decided during assessment.",
+            "Go_Hct0xI": "Ask about contact lenses",
+            "VUciO7yRS": {
+              "webPageId": "Iki09o_ls"
+            },
+            "ZTgriefO7": false
+          },
+          "source_paths": [
+            "/",
+            "/eye-care",
+            "/fees",
+            "/eye-care/eye-exams",
+            "/eye-care/dry-eye-assessments",
+            "/eye-care/myopia-consultations",
+            "/eye-care/childrens-eye-care",
+            "/eye-care/contact-lenses"
+          ]
+        },
+        {
+          "id": "GR8xNxxoX",
+          "fields": {
+            "RJ58wle3V": "Children's eye care",
+            "fDVKWZo5h": "A first visit that makes room for small questions.",
+            "Rv5y8Rdsw": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "childrens-eye-care"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "GR8xNxxoX",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "EhSadHwkh": "childrens-eye-care",
+            "QXVbdYwSo": {
+              "src": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491",
+              "srcSet": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?scale-down-to=512&width=736&height=491 512w,https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 491
+            },
+            "id": "GR8xNxxoX",
+            "tezvKApTZ": "Parents and carers arranging a child's private eye exam.",
+            "OzwfnL9mF": "\u00a345",
+            "Q2Y44hg9R": "Allow 40 minutes",
+            "qb1mjIc8L": "Private exam only. Glasses and specialist consultations are separate.",
+            "tays8xFlY": "A new room and unfamiliar equipment can feel like a lot. We explain each part of the appointment, give your child time to settle and involve you in the conversation.",
+            "HGD847k0j": "Help us get to know your child.",
+            "klwDvXyMf": "We ask about things you have noticed at home or school, assess vision and discuss any next steps with you. Your child does not need to know every letter on an eye chart to visit.",
+            "XkDR0aO8y": "Bring any glasses your child wears and notes from previous eye appointments. Let us know ahead of time about communication or access needs.",
+            "XmkXOW5AF": "Can I stay with my child?",
+            "UqXu0d9vN": "Yes. A parent or carer stays with the child for the appointment.",
+            "Go_Hct0xI": "Request a children's appointment",
+            "VUciO7yRS": {
+              "webPageId": "Iki09o_ls"
+            },
+            "ZTgriefO7": false
+          },
+          "source_paths": [
+            "/",
+            "/eye-care",
+            "/fees",
+            "/eye-care/eye-exams",
+            "/eye-care/dry-eye-assessments",
+            "/eye-care/myopia-consultations",
+            "/eye-care/childrens-eye-care",
+            "/eye-care/contact-lenses"
+          ]
+        },
+        {
+          "id": "v21si6JeH",
+          "fields": {
+            "RJ58wle3V": "Eye exams",
+            "fDVKWZo5h": "A clear picture of your vision, with time to talk it through.",
+            "Rv5y8Rdsw": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "eye-exams"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "v21si6JeH",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "EhSadHwkh": "eye-exams",
+            "QXVbdYwSo": {
+              "src": "https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?width=736&height=1104",
+              "srcSet": "https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?scale-down-to=1024&width=736&height=1104 682w,https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?width=736&height=1104 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 1104
+            },
+            "id": "v21si6JeH",
+            "Q2Y44hg9R": "Allow 45 minutes",
+            "OzwfnL9mF": "\u00a365",
+            "tezvKApTZ": "Adults booking a routine private eye exam.",
+            "qb1mjIc8L": "Includes the private exam and prescription discussion. Frames, lenses and additional appointments are separate.",
+            "tays8xFlY": "An eye exam starts with how you see and how your eyes feel. We ask about your day, check your vision and explain what we find in plain language.",
+            "HGD847k0j": "More than reading the bottom line.",
+            "klwDvXyMf": "We discuss your history, check your prescription and examine your eye health. If you need glasses or a further assessment, we explain the options and the next step.",
+            "XkDR0aO8y": "Bring your current glasses, details of any contact lenses and a list of medicines you take. Tell us if you need extra help during the visit.",
+            "XmkXOW5AF": "Do I have to buy glasses here?",
+            "UqXu0d9vN": "No. We will give you your prescription and explain it. Choosing glasses with us is your decision.",
+            "Go_Hct0xI": "Request an eye exam",
+            "VUciO7yRS": {
+              "webPageId": "Iki09o_ls"
+            },
+            "ZTgriefO7": false
+          },
+          "source_paths": [
+            "/",
+            "/eye-care",
+            "/fees",
+            "/eye-care/eye-exams",
+            "/eye-care/dry-eye-assessments",
+            "/eye-care/myopia-consultations",
+            "/eye-care/childrens-eye-care",
+            "/eye-care/contact-lenses"
+          ]
+        }
+      ],
+      "observed_count": 5,
+      "inferred_field_map": {
+        "RJ58wle3V": "title",
+        "fDVKWZo5h": "card description",
+        "EhSadHwkh": "slug",
+        "Rv5y8Rdsw": "detail link",
+        "QXVbdYwSo": "image",
+        "OzwfnL9mF": "price label",
+        "Q2Y44hg9R": "duration label",
+        "tezvKApTZ": "audience",
+        "tays8xFlY": "intro paragraph",
+        "HGD847k0j": "section heading",
+        "klwDvXyMf": "process paragraph",
+        "XkDR0aO8y": "preparation paragraph",
+        "qb1mjIc8L": "fee inclusions",
+        "XmkXOW5AF": "FAQ question",
+        "UqXu0d9vN": "FAQ answer",
+        "Go_Hct0xI": "CTA label",
+        "VUciO7yRS": "CTA link",
+        "ZTgriefO7": "urgent-care guidance boolean"
+      }
+    },
+    {
+      "collection_query_id": "f0b63de8-6a85-4f3b-8ac7-4a52df2483b0",
+      "inferred_name": "Eyewear gallery",
+      "records": [
+        {
+          "id": "QZz3c1FXp",
+          "fields": {
+            "qIrGu36Sf": "FPgYHhMcb",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/ITAy2bggaZndTgVGEXc5Z7aMDc.jpg?width=736&height=981",
+              "srcSet": "https://framerusercontent.com/images/ITAy2bggaZndTgVGEXc5Z7aMDc.jpg?width=736&height=981 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 981
+            },
+            "mQxS5rIof": "Soft round",
+            "i1HeqXY9d": "Round tortoiseshell frames and a blue denim shirt.",
+            "QHQk0wIfW": "soft-round",
+            "id": "QZz3c1FXp"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        },
+        {
+          "id": "kVJyqgZD8",
+          "fields": {
+            "qIrGu36Sf": "GVyOHdnsy",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?width=736&height=736",
+              "srcSet": "https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?scale-down-to=512&width=736&height=736 512w,https://framerusercontent.com/images/cDCDqlh13atQwggG9AQdnVX5LV4.jpg?width=736&height=736 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 736
+            },
+            "mQxS5rIof": "Defined square",
+            "i1HeqXY9d": "Smiling man wearing bold square black frames.",
+            "QHQk0wIfW": "defined-square",
+            "id": "kVJyqgZD8"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        },
+        {
+          "id": "brGEeWWxs",
+          "fields": {
+            "qIrGu36Sf": "FPgYHhMcb",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?width=736&height=736",
+              "srcSet": "https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?scale-down-to=512&width=736&height=736 512w,https://framerusercontent.com/images/KCzm0kAQNyyCC3T1hKbmnOAdzeA.jpg?width=736&height=736 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 736
+            },
+            "mQxS5rIof": "Fine metal",
+            "i1HeqXY9d": "Fine gold metal glasses with a softly rounded square shape.",
+            "QHQk0wIfW": "fine-metal",
+            "id": "brGEeWWxs"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        },
+        {
+          "id": "Ial9BBf5L",
+          "fields": {
+            "qIrGu36Sf": "GVyOHdnsy",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/Jb7vOX3tSml5VRXGKKIvUI5M8k.jpg?width=700&height=933",
+              "srcSet": "https://framerusercontent.com/images/Jb7vOX3tSml5VRXGKKIvUI5M8k.jpg?width=700&height=933 700w",
+              "pixelWidth": 700,
+              "pixelHeight": 933
+            },
+            "mQxS5rIof": "Everyday acetate",
+            "i1HeqXY9d": "Transparent rose acetate frames worn with a green knit.",
+            "QHQk0wIfW": "everyday-acetate",
+            "id": "Ial9BBf5L"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        },
+        {
+          "id": "KwKEs6jHo",
+          "fields": {
+            "qIrGu36Sf": "FPgYHhMcb",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/DcixPfFIZTFIFOybZTXerepOw.jpg?width=700&height=875",
+              "srcSet": "https://framerusercontent.com/images/DcixPfFIZTFIFOybZTXerepOw.jpg?width=700&height=875 700w",
+              "pixelWidth": 700,
+              "pixelHeight": 875
+            },
+            "mQxS5rIof": "Quiet colour",
+            "i1HeqXY9d": "Fine round bronze glasses worn with a muted green shirt.",
+            "QHQk0wIfW": "quiet-colour",
+            "id": "KwKEs6jHo"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        },
+        {
+          "id": "VSBZucCai",
+          "fields": {
+            "qIrGu36Sf": "GVyOHdnsy",
+            "NOGVpbadC": {
+              "src": "https://framerusercontent.com/images/34j87Vk7SMXMumMpR1UlxAyNbw.jpg?width=474&height=671",
+              "srcSet": "https://framerusercontent.com/images/34j87Vk7SMXMumMpR1UlxAyNbw.jpg?width=474&height=671 474w",
+              "pixelWidth": 474,
+              "pixelHeight": 671
+            },
+            "mQxS5rIof": "Sun-ready",
+            "i1HeqXY9d": "Bold square sunglasses against a muted blue background.",
+            "QHQk0wIfW": "sun-ready",
+            "id": "VSBZucCai"
+          },
+          "source_paths": [
+            "/eyewear"
+          ]
+        }
+      ],
+      "observed_count": 6,
+      "inferred_field_map": {
+        "mQxS5rIof": "title",
+        "QHQk0wIfW": "slug",
+        "NOGVpbadC": "image",
+        "i1HeqXY9d": "image description",
+        "qIrGu36Sf": "layout/category enum (meaning unverified)"
+      }
+    },
+    {
+      "collection_query_id": "3063cd7f-8c51-485c-8087-65e1e5a7e501",
+      "inferred_name": "Journal",
+      "records": [
+        {
+          "id": "kGQukq9ya",
+          "fields": {
+            "laeaUiqQj": "What to bring to your eye exam",
+            "CXP_4zcXl": "Your visit",
+            "p1GghnPFd": "A few useful things can make the conversation easier.",
+            "ORwl1A7qk": {
+              "src": "https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?width=736&height=1104",
+              "srcSet": "https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?scale-down-to=1024&width=736&height=1104 682w,https://framerusercontent.com/images/hbnbTgss2QugxRu7m0E0rmBo.jpg?width=736&height=1104 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 1104
+            },
+            "HSzZmSj5j": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "eye-exams"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "v21si6JeH",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "YQZfkMJEr": "what-to-bring-to-your-eye-exam",
+            "dqkEDVDHl": "Explore eye exams",
+            "id": "kGQukq9ya",
+            "Q6xE3XJj4": {
+              "collectionId": "3063cd7f-8c51-485c-8087-65e1e5a7e501default",
+              "pointer": "[1,[4,\"p\",{\"dir\":\"auto\"},[5,\"Bring the glasses you currently use, including reading glasses or a second pair. If you wear contact lenses, bring the lens details and ask the practice whether to arrive wearing them.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"A list of medicines and notes from previous eye appointments can help you explain your history. You do not need to have every answer ready.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Write down the questions you want to ask. Tell us about the everyday moments that feel difficult, whether that is reading, screens or seeing at a distance.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Let the practice know about any communication or access needs before your visit. Your confirmation will explain the arrangements and any further preparation.\"]]]"
+            },
+            "M1jmY463Z": "Practice notes",
+            "JAmjKqfVo": null
+          },
+          "source_paths": [
+            "/journal",
+            "/journal/what-to-bring-to-your-eye-exam"
+          ]
+        },
+        {
+          "id": "cRiUAUkqb",
+          "fields": {
+            "laeaUiqQj": "Choosing frames beyond the mirror",
+            "CXP_4zcXl": "Eyewear",
+            "p1GghnPFd": "The shape you like is only one part of a pair you will enjoy wearing.",
+            "ORwl1A7qk": {
+              "src": "https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?width=735&height=1105",
+              "srcSet": "https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?scale-down-to=1024&width=735&height=1105 681w,https://framerusercontent.com/images/8prWkSiH9nkTk1ckq6dnzgA5c.jpg?width=735&height=1105 735w",
+              "pixelWidth": 735,
+              "pixelHeight": 1105
+            },
+            "HSzZmSj5j": {
+              "webPageId": "kkKQ6cjvb"
+            },
+            "YQZfkMJEr": "choosing-frames-beyond-the-mirror",
+            "dqkEDVDHl": "Explore eyewear",
+            "id": "cRiUAUkqb",
+            "Q6xE3XJj4": {
+              "collectionId": "3063cd7f-8c51-485c-8087-65e1e5a7e501default",
+              "pointer": "[1,[4,\"p\",{\"dir\":\"auto\"},[5,\"Start by trying more than one shape. A familiar style gives you a reference point; a different one can help you notice what you prefer.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Pay attention to how each frame feels as well as how it looks. Ask the adviser about the fit at your bridge and temples, and how it will work with your prescription.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Think about your usual day. Glasses for long hours at a desk may invite a different conversation from a pair used mainly for reading. Explain where and when you expect to wear them.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Before you decide, ask for a complete frame-and-lens quote. You should understand what is included and have time to compare your options.\"]]]"
+            },
+            "M1jmY463Z": "Practice notes",
+            "JAmjKqfVo": null
+          },
+          "source_paths": [
+            "/journal",
+            "/journal/choosing-frames-beyond-the-mirror"
+          ]
+        },
+        {
+          "id": "Hf8u1AKda",
+          "fields": {
+            "laeaUiqQj": "Questions to ask at a myopia consultation",
+            "CXP_4zcXl": "Family care",
+            "p1GghnPFd": "A useful consultation should leave you clearer about the next decision.",
+            "ORwl1A7qk": {
+              "src": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491",
+              "srcSet": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?scale-down-to=512&width=736&height=491 512w,https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491 736w",
+              "pixelWidth": 736,
+              "pixelHeight": 491
+            },
+            "HSzZmSj5j": {
+              "webPageId": "ErRI1YRHJ",
+              "pathVariables": {
+                "EhSadHwkh": "myopia-consultations"
+              },
+              "unresolvedPathSlugs": {
+                "EhSadHwkh": {
+                  "collectionItemId": "teJ6rPcfm",
+                  "collectionId": "Y3PSWdst6"
+                }
+              }
+            },
+            "YQZfkMJEr": "questions-to-ask-at-a-myopia-consultation",
+            "dqkEDVDHl": "Explore myopia care",
+            "id": "Hf8u1AKda",
+            "Q6xE3XJj4": {
+              "collectionId": "3063cd7f-8c51-485c-8087-65e1e5a7e501default",
+              "pointer": "[1,[4,\"p\",{\"dir\":\"auto\"},[5,\"Myopia means short-sightedness. If you are arranging a consultation for your child, bring current glasses and previous prescriptions if you have them.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Ask what the assessment shows, which options may be suitable and why. Ask what your child would need to do day to day and what follow-up would involve.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Discuss the complete cost, including anything outside the initial appointment. It is reasonable to ask about alternatives and take time to consider a proposed plan.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The right advice depends on your child\u2019s assessment. General information on a website cannot tell you which option is suitable for them.\"]]]"
+            },
+            "M1jmY463Z": "Practice notes",
+            "JAmjKqfVo": "https://www.nhs.uk/conditions/short-sightedness/"
+          },
+          "source_paths": [
+            "/journal",
+            "/journal/questions-to-ask-at-a-myopia-consultation"
+          ]
+        }
+      ],
+      "observed_count": 3,
+      "inferred_field_map": {
+        "laeaUiqQj": "title",
+        "CXP_4zcXl": "category",
+        "p1GghnPFd": "standfirst",
+        "YQZfkMJEr": "slug",
+        "Q6xE3XJj4": "rich text body",
+        "ORwl1A7qk": "image",
+        "M1jmY463Z": "credit/byline",
+        "JAmjKqfVo": "optional external further-reading link",
+        "HSzZmSj5j": "associated service link",
+        "dqkEDVDHl": "associated-service CTA label"
+      }
+    }
+  ]
+}

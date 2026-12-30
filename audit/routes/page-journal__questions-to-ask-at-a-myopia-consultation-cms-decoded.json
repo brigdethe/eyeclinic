@@ -1,0 +1,76 @@
+{
+  "0": {
+    "__map__": [
+      [
+        "{\"from\":\"3063cd7f-8c51-485c-8087-65e1e5a7e501\",\"select\":[{\"collection\":\"eXp5Td6fK\",\"name\":\"laeaUiqQj\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"CXP_4zcXl\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"p1GghnPFd\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"Q6xE3XJj4\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"ORwl1A7qk\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"M1jmY463Z\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"JAmjKqfVo\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"HSzZmSj5j\",\"type\":\"Identifier\"},{\"collection\":\"eXp5Td6fK\",\"name\":\"dqkEDVDHl\",\"type\":\"Identifier\"}],\"where\":{\"type\":\"BinaryOperation\",\"operator\":\"==\",\"left\":{\"type\":\"TypeCast\",\"value\":{\"type\":\"Identifier\",\"name\":\"YQZfkMJEr\",\"collection\":\"eXp5Td6fK\"},\"dataType\":\"STRING\"},\"right\":{\"type\":\"LiteralValue\",\"value\":\"questions-to-ask-at-a-myopia-consultation\"}}}default",
+        [
+          {
+            "laeaUiqQj": {
+              "type": "string",
+              "value": "Questions to ask at a myopia consultation"
+            },
+            "CXP_4zcXl": {
+              "type": "string",
+              "value": "Family care"
+            },
+            "p1GghnPFd": {
+              "type": "string",
+              "value": "A useful consultation should leave you clearer about the next decision."
+            },
+            "Q6xE3XJj4": {
+              "type": "richtext",
+              "value": {
+                "collectionId": "3063cd7f-8c51-485c-8087-65e1e5a7e501default",
+                "pointer": "[1,[4,\"p\",{\"dir\":\"auto\"},[5,\"Myopia means short-sightedness. If you are arranging a consultation for your child, bring current glasses and previous prescriptions if you have them.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Ask what the assessment shows, which options may be suitable and why. Ask what your child would need to do day to day and what follow-up would involve.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"Discuss the complete cost, including anything outside the initial appointment. It is reasonable to ask about alternatives and take time to consider a proposed plan.\"]],[4,\"p\",{\"dir\":\"auto\"},[5,\"The right advice depends on your child\u2019s assessment. General information on a website cannot tell you which option is suitable for them.\"]]]"
+              }
+            },
+            "ORwl1A7qk": {
+              "type": "responsiveimage",
+              "value": {
+                "src": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491",
+                "srcSet": "https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?scale-down-to=512&width=736&height=491 512w,https://framerusercontent.com/images/CFhBXej5lNXb1RLjGPWxJrmc6Y.jpg?width=736&height=491 736w",
+                "pixelWidth": 736,
+                "pixelHeight": 491
+              }
+            },
+            "M1jmY463Z": {
+              "type": "string",
+              "value": "Practice notes"
+            },
+            "JAmjKqfVo": {
+              "type": "link",
+              "value": "https://www.nhs.uk/conditions/short-sightedness/"
+            },
+            "HSzZmSj5j": {
+              "type": "link",
+              "value": {
+                "webPageId": "ErRI1YRHJ",
+                "pathVariables": {
+                  "EhSadHwkh": "myopia-consultations"
+                },
+                "unresolvedPathSlugs": {
+                  "EhSadHwkh": {
+                    "collectionItemId": "teJ6rPcfm",
+                    "collectionId": "Y3PSWdst6"
+                  }
+                }
+              }
+            },
+            "dqkEDVDHl": {
+              "type": "string",
+              "value": "Explore myopia care"
+            }
+          }
+        ]
+      ]
+    ]
+  },
+  "1": {
+    "__map__": [
+      [
+        "getSlugByRecordId|Y3PSWdst6|default|teJ6rPcfm",
+        "myopia-consultations"
+      ]
+    ]
+  }
+}

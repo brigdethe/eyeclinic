@@ -1,0 +1,24 @@
+// Test only our local adapter/guard, with in-memory mocks; never execute emitted Framer modules.
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
+globalThis.location={origin:'https://local.test'};
+let calls=0;globalThis.fetch=async()=>{calls++;return new Response(Uint8Array.from([0,1,2,3,4,5]))};
+const {localCMSFetch,localizeDecoded}=await import('../site/local-cms-range.mjs');
+const read=async u=>[...new Uint8Array(await (await localCMSFetch(u)).arrayBuffer())];
+assert.deepEqual(await read('/a.framercms?range=0-1,4-5'),[0,1,4,5]);
+assert.deepEqual(await read('/a.framercms?range=2-3'),[2,3]);assert.equal(calls,1);
+await assert.rejects(()=>localCMSFetch('https://remote.test/a.framercms'));
+await assert.rejects(()=>localCMSFetch('/a.framercms?range=0-999'));
+const mapping=JSON.parse(readFileSync(new URL('../localization-map.json',import.meta.url)));
+const image=mapping.resources.find(r=>r.category==='image');
+assert.equal(localizeDecoded({src:image.source_url,width:12}).src,image.url);
+let fetches=0;const context={URL,Request,TypeError,Set,Promise,location:{href:'https://local.test/',origin:'https://local.test'},navigator:{sendBeacon:()=>true},document:{addEventListener(){}},XMLHttpRequest:class{open(){}},fetch:async()=>{fetches++;return 'ok'}};
+context.window=context;
+vm.runInNewContext(readFileSync(new URL('../site/local-runtime-guard.js',import.meta.url),'utf8'),context);
+assert.equal(await context.fetch('/visit'),'ok');
+await assert.rejects(()=>context.fetch('https://remote.test/a'));
+await assert.rejects(()=>context.fetch('/visit',{method:'POST'}));
+await assert.rejects(()=>context.fetch('/unmapped-service'));
+assert.equal(fetches,1);assert.equal(context.navigator.sendBeacon('/visit','x'),false);
+console.log('PASS: cached CMS slicing, invalid ranges, decoded media, local-only reads and no submissions (mocked; no sockets)');

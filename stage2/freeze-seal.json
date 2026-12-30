@@ -1,0 +1,12 @@
+{
+  "sealed_at_utc": "2026-12-29T23:33:42.008874+00:00",
+  "algorithm": "sha256",
+  "checksum_file": "frozen-reference/SHA256SUMS",
+  "checksum_file_sha256": "0ddb4f58e006864f90118b76becb2d6debf6ac9c5e2adf98a911f4cd4d75fb80",
+  "listed_files": 148,
+  "all_reference_files_including_checksum": 149,
+  "combined_manifest_sha256": "47f1f481ae1022a3eaf864a5a7278e210d25140bc5fc6550b7b56255946fbeab",
+  "local_file_mode": "0444",
+  "local_directory_mode": "0555",
+  "note": "Original file bytes are unmodified. Read-only modes prevent casual local changes; the hash ledger supplies portable integrity."
+}

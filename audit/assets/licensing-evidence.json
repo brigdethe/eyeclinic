@@ -1,0 +1,205 @@
+{
+  "scope": "Observed notices and unknowns only; this audit is not a rights clearance or a conclusion that public availability grants reuse rights.",
+  "fonts": [
+    {
+      "file": "/workspaces/morrow-optometry/audit/assets/evidence/samples/inter-latin-400.woff2",
+      "names": [
+        {
+          "name_id": 0,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Copyright 2016 The Inter Project Authors"
+        },
+        {
+          "name_id": 1,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Inter"
+        },
+        {
+          "name_id": 2,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Regular"
+        },
+        {
+          "name_id": 5,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Version 4.000;git-a52131595"
+        }
+      ]
+    },
+    {
+      "file": "/workspaces/morrow-optometry/audit/assets/evidence/samples/manrope-600.woff2",
+      "names": [
+        {
+          "name_id": 0,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Copyright 2019-2021 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+        },
+        {
+          "name_id": 1,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Manrope SemiBold"
+        },
+        {
+          "name_id": 2,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Regular"
+        },
+        {
+          "name_id": 5,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Version 4.505"
+        },
+        {
+          "name_id": 8,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Mikhail Sharanda"
+        },
+        {
+          "name_id": 9,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "Mikhail Sharanda"
+        },
+        {
+          "name_id": 11,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "http://gent.media"
+        },
+        {
+          "name_id": 12,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "http://gent.media"
+        },
+        {
+          "name_id": 13,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+        },
+        {
+          "name_id": 14,
+          "platform_id": 1,
+          "encoding_id": 0,
+          "language_id": 0,
+          "value": "http://scripts.sil.org/OFL"
+        },
+        {
+          "name_id": 0,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Copyright 2019-2021 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+        },
+        {
+          "name_id": 1,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Manrope SemiBold"
+        },
+        {
+          "name_id": 2,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Regular"
+        },
+        {
+          "name_id": 5,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Version 4.505"
+        },
+        {
+          "name_id": 8,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Mikhail Sharanda"
+        },
+        {
+          "name_id": 9,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "Mikhail Sharanda"
+        },
+        {
+          "name_id": 11,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "http://gent.media"
+        },
+        {
+          "name_id": 12,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "http://gent.media"
+        },
+        {
+          "name_id": 13,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+        },
+        {
+          "name_id": 14,
+          "platform_id": 3,
+          "encoding_id": 1,
+          "language_id": 1033,
+          "value": "http://scripts.sil.org/OFL"
+        }
+      ]
+    }
+  ],
+  "javascript_notices": [
+    {
+      "source": "runtime/modules/framer.CYhSDiBk.mjs",
+      "offset": 94776,
+      "text": "/**\n* @license Emotion v11.0.0\n* MIT License\n*\n* Copyright (c) Emotion team and other contributors\n*\n* Permission is hereby granted, free of charge, to any person obtaining a copy\n* of this software and associated documentation files (the \"Software\"), to deal\n* in the Software without restriction, including without limitation the rights\n* to use, copy, modify, merge, publish, distribute, sublicense, and/or sell\n* copies of the Software, and to permit persons to whom the Software is\n* furnished to do so, subject to the following conditions:\n*\n* The above copyright notice and this permission notice shall be included in all\n* copies or substantial portions of the Software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n* FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n* LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n* OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n* SOFTWARE.\n*/"
+    },
+    {
+      "source": "runtime/modules/framer.CYhSDiBk.mjs",
+      "offset": 123922,
+      "text": "/** @license React v16.13.1\n* react-is.production.min.js\n*\n* Copyright (c) Facebook, Inc. and its affiliates.\n*\n* This source code is licensed under the MIT license found in the\n* LICENSE file in the root directory of this source tree.\n*/"
+    }
+  ],
+  "site_notice": "\u00a9 2026 Morrow Optometry.",
+  "image_rights": {
+    "status": "unknown",
+    "evidence": "No per-image author, stock attribution, license file, purchase receipt, or reuse grant was established in 21 public route HTML,55 published modules, or five CMS file scans. Opaque Framer CDN names do not establish rights.",
+    "action": "Obtain owner confirmation and any original stock/font/icon/template licenses before redistribution."
+  },
+  "framer_runtime_rights": {
+    "status": "unknown beyond embedded component notices",
+    "evidence": "Emotion MIT and React MIT component notices were present; these notices do not establish a blanket license for the entire generated Framer runtime, site design, photographs, copy, or custom components."
+  }
+}

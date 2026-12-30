@@ -1,0 +1,180 @@
+[
+  {
+    "file": "/workspaces/morrow-optometry/audit/assets/evidence/samples/inter-latin-400.woff2",
+    "names": [
+      {
+        "name_id": 0,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Copyright 2016 The Inter Project Authors"
+      },
+      {
+        "name_id": 1,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Inter"
+      },
+      {
+        "name_id": 2,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Regular"
+      },
+      {
+        "name_id": 5,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Version 4.000;git-a52131595"
+      }
+    ]
+  },
+  {
+    "file": "/workspaces/morrow-optometry/audit/assets/evidence/samples/manrope-600.woff2",
+    "names": [
+      {
+        "name_id": 0,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Copyright 2019-2021 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+      },
+      {
+        "name_id": 1,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Manrope SemiBold"
+      },
+      {
+        "name_id": 2,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Regular"
+      },
+      {
+        "name_id": 5,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Version 4.505"
+      },
+      {
+        "name_id": 8,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Mikhail Sharanda"
+      },
+      {
+        "name_id": 9,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "Mikhail Sharanda"
+      },
+      {
+        "name_id": 11,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "http://gent.media"
+      },
+      {
+        "name_id": 12,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "http://gent.media"
+      },
+      {
+        "name_id": 13,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+      },
+      {
+        "name_id": 14,
+        "platform_id": 1,
+        "encoding_id": 0,
+        "language_id": 0,
+        "value": "http://scripts.sil.org/OFL"
+      },
+      {
+        "name_id": 0,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Copyright 2019-2021 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+      },
+      {
+        "name_id": 1,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Manrope SemiBold"
+      },
+      {
+        "name_id": 2,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Regular"
+      },
+      {
+        "name_id": 5,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Version 4.505"
+      },
+      {
+        "name_id": 8,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Mikhail Sharanda"
+      },
+      {
+        "name_id": 9,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "Mikhail Sharanda"
+      },
+      {
+        "name_id": 11,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "http://gent.media"
+      },
+      {
+        "name_id": 12,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "http://gent.media"
+      },
+      {
+        "name_id": 13,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+      },
+      {
+        "name_id": 14,
+        "platform_id": 3,
+        "encoding_id": 1,
+        "language_id": 1033,
+        "value": "http://scripts.sil.org/OFL"
+      }
+    ]
+  }
+]

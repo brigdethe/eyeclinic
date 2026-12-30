@@ -1,0 +1,16 @@
+HTTP/2 200 
+alt-svc: h3=":443"; ma=2592000
+cache-control: public, max-age=0, must-revalidate
+content-type: text/html
+date: Tue, 29 Dec 2026 23:20:45 GMT
+etag: "f4cb8e25079c5ab8a72f4a68d1741988"
+framer-site-id: 3a8d7615a2438021a509bd7466914f725f823a6af0f71cf2cd10e7fe13eb7fdf
+last-modified: Thu, 12 Nov 2026 17:54:52 GMT
+link: <https://framerusercontent.com>; rel="preconnect", <https://framerusercontent.com>; rel="preconnect"; crossorigin=""
+server: Framer/e134670
+server-timing: region;desc="us-east-1", cache;desc="cached", ssg-status;desc="optimized", version;desc="e134670", instance;desc="d40511a", route;desc="id=augiA20Il&locale=default", country;desc="US"
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding, Accept
+x-content-type-options: nosniff
+content-length: 332910
+

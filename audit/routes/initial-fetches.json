@@ -1,0 +1,81 @@
+[
+  {
+    "requested_url": "https://morrowoptometry.framer.website/",
+    "fetched_at": "2026-12-29T23:20:54.815698+00:00",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://morrowoptometry.framer.website/",
+    "headers": {
+      "Alt-Svc": "h3=\":443\"; ma=2592000",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "332910",
+      "Content-Type": "text/html",
+      "Date": "Tue, 29 Dec 2026 23:20:54 GMT",
+      "Etag": "\"f4cb8e25079c5ab8a72f4a68d1741988\"",
+      "Framer-Site-Id": "3a8d7615a2438021a509bd7466914f725f823a6af0f71cf2cd10e7fe13eb7fdf",
+      "Last-Modified": "Thu, 12 Nov 2026 17:54:52 GMT",
+      "Link": "<https://framerusercontent.com>; rel=\"preconnect\", <https://framerusercontent.com>; rel=\"preconnect\"; crossorigin=\"\"",
+      "Server": "Framer/e134670",
+      "Server-Timing": "region;desc=\"us-east-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"e134670\", instance;desc=\"e01fb6e\", route;desc=\"id=augiA20Il&locale=default\", country;desc=\"US\"",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Vary": "Accept-Encoding, Accept",
+      "X-Content-Type-Options": "nosniff",
+      "Connection": "close"
+    },
+    "evidence_file": "home.html",
+    "bytes": 332910,
+    "sha256": "17909af5759c5e56a6a9e92405497c76d93ec0f83495720b643b96229f943f1b"
+  },
+  {
+    "requested_url": "https://morrowoptometry.framer.website/sitemap.xml",
+    "fetched_at": "2026-12-29T23:20:54.816389+00:00",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://morrowoptometry.framer.website/sitemap.xml",
+    "headers": {
+      "Alt-Svc": "h3=\":443\"; ma=2592000",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "1678",
+      "Content-Type": "text/xml",
+      "Date": "Tue, 29 Dec 2026 23:20:53 GMT",
+      "Etag": "\"a63d66c1cbb06ad4aeadf856f0163207\"",
+      "Framer-Site-Id": "3a8d7615a2438021a509bd7466914f725f823a6af0f71cf2cd10e7fe13eb7fdf",
+      "Last-Modified": "Thu, 12 Nov 2026 17:54:49 GMT",
+      "Server": "Framer/e134670",
+      "Server-Timing": "region;desc=\"us-east-1\", cache;desc=\"not-cached\", ssg-status;desc=\"optimized\", version;desc=\"e134670\", instance;desc=\"64b4550\", route;desc=\"id=SITEMAP&locale=\", country;desc=\"US\"",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Connection": "close"
+    },
+    "evidence_file": "sitemap.xml",
+    "bytes": 1678,
+    "sha256": "9a399133cf03b6bf45d5b5d76be72b65755e0c64c59e69d875fd5e033edde30b"
+  },
+  {
+    "requested_url": "https://morrowoptometry.framer.website/robots.txt",
+    "fetched_at": "2026-12-29T23:20:54.817245+00:00",
+    "method": "GET",
+    "status": 200,
+    "final_url": "https://morrowoptometry.framer.website/robots.txt",
+    "headers": {
+      "Alt-Svc": "h3=\":443\"; ma=2592000",
+      "Cache-Control": "public, max-age=0, must-revalidate",
+      "Content-Length": "83",
+      "Content-Type": "text/plain",
+      "Date": "Tue, 29 Dec 2026 23:20:54 GMT",
+      "Etag": "\"fdf36d9bf2accbac97588d5f9653d542\"",
+      "Framer-Site-Id": "3a8d7615a2438021a509bd7466914f725f823a6af0f71cf2cd10e7fe13eb7fdf",
+      "Last-Modified": "Thu, 12 Nov 2026 17:54:49 GMT",
+      "Server": "Framer/e134670",
+      "Server-Timing": "region;desc=\"us-east-1\", cache;desc=\"cached\", ssg-status;desc=\"optimized\", version;desc=\"e134670\", instance;desc=\"d40511a\", route;desc=\"id=robots.txt&locale=\", country;desc=\"US\"",
+      "Strict-Transport-Security": "max-age=31536000",
+      "Vary": "Accept-Encoding",
+      "X-Content-Type-Options": "nosniff",
+      "Connection": "close"
+    },
+    "evidence_file": "robots.txt",
+    "bytes": 83,
+    "sha256": "fec0b04005c43ccd15d3b2b4cb2ed9774f5d69ab3621feb2ae978171b5bf0158"
+  }
+]
