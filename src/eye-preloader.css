@@ -1,0 +1,39 @@
+html, body { margin: 0; min-width: 0; min-height: 100%; background: #fff; }
+main {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+.wordmark {
+  color: #000;
+  -webkit-text-fill-color: #000;
+  -webkit-text-stroke: .028em #fff;
+  font-family: Arial, sans-serif;
+  font-size: clamp(36px, 9vw, 72px);
+  font-weight: 400;
+  line-height: .98;
+  letter-spacing: -.025em;
+  text-align: center;
+  padding: .25em;
+}
+.wordmark-line { white-space: nowrap; }
+.eye-glyph {
+  position: relative;
+  display: inline-block;
+  width: .556em;
+  height: 1ex;
+  vertical-align: baseline;
+  margin-right: -.025em;
+}
+#experimental-eye {
+  position: absolute;
+  display: block;
+  left: 50%;
+  top: 50%;
+  /* 84-unit circle + 3.2-unit stroke: the visible outline is exactly 1ex.
+     The larger transparent canvas lets lashes extend without affecting type. */
+  width: calc(1ex * 160 / 87.2);
+  height: calc(1ex * 140 / 87.2);
+  transform: translate(-50%, -50%);
+}
