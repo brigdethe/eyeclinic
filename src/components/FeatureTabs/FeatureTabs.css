@@ -1,0 +1,252 @@
+.feature-tabs {
+  --panel-background: var(--feature-panel-blue);
+  --panel-text: var(--ink);
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+  margin-inline: auto;
+  color: var(--ink);
+  scroll-margin-top: 80px;
+}
+
+.feature-tabs[data-tone='green'] {
+  --panel-background: var(--feature-panel-green);
+  --panel-text: var(--white);
+  --button-text: var(--green-deep); /* On the blue pages too, where it is blue. */
+}
+
+/* White on the green, even inside a pale section. */
+.feature-tabs[data-tone='green'] .button {
+  --button-fill: var(--blue-deep);
+  --button-fill-text: var(--white);
+  color: var(--button-text);
+  background: var(--white);
+}
+
+.feature-tabs-stage {
+  position: relative;
+  display: grid;
+  grid-template-rows: minmax(180px, 1fr) auto;
+  min-height: min(594px, 100svh - 80px);
+}
+
+/* On phones it ends just behind the panel's rounded corners, so the photos are sized and centred
+   for the part that shows, as the user asked. */
+.feature-tabs-photos {
+  position: relative;
+  grid-row: 1;
+  margin-bottom: calc(var(--corner) * -2);
+  overflow: hidden;
+  border-radius: var(--corner);
+  background: var(--paper);
+}
+
+.feature-tabs-photos img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* A photo that must be seen whole, in the part the panel leaves free, over a blurred copy of
+   itself. Its edges fade into the copy, so there is no seam. */
+.feature-tabs-whole {
+  --covered: 0px;
+  --side: #000; /* No fade at the sides, which reach the card's own edges. */
+  position: absolute;
+  inset: 0;
+}
+
+.feature-tabs-photos .feature-tabs-whole img + img {
+  top: 50%;
+  left: var(--covered);
+  width: calc(100% - var(--covered));
+  height: auto;
+  aspect-ratio: 4 / 3;
+  transform: translateY(-50%);
+  mask-image: linear-gradient(transparent, #000 10%, #000 90%, transparent), linear-gradient(to right, var(--side), #000 12%);
+  mask-composite: intersect;
+}
+
+.feature-tabs-panel {
+  position: relative;
+  z-index: 1;
+  grid-row: 2;
+  min-width: 0;
+  padding: 24px;
+  border-radius: var(--corner);
+  color: var(--panel-text);
+  background: var(--panel-background);
+}
+
+.feature-tabs-tabs {
+  display: flex;
+  gap: 20px;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 28px;
+}
+
+.feature-tabs-tabs button {
+  position: relative;
+  flex: none;
+  min-height: var(--control);
+  padding: 0 0 8px;
+  border: 0;
+  color: inherit;
+  background: none;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.feature-tabs-tabs button::before {
+  position: absolute;
+  inset: -8px 0;
+  content: '';
+}
+
+.feature-tabs-tabs button::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s var(--ease-soft);
+}
+
+.feature-tabs-tabs button[aria-selected='true'],
+.feature-tabs-tabs button:hover { opacity: 1; }
+.feature-tabs-tabs button[aria-selected='true']::after { transform: scaleX(1); }
+
+.feature-tabs-tabs button:focus-visible,
+.feature-tabs-slide:focus-visible {
+  outline: 2px solid var(--panel-text);
+  outline-offset: 4px;
+}
+
+.feature-tabs-copy { display: grid; }
+
+.feature-tabs-slide {
+  display: flex;
+  grid-area: 1 / 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.feature-tabs-label {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.feature-tabs-slide h2 {
+  margin: 0;
+  font-size: var(--feature-title);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.feature-tabs-description {
+  margin: 12px 0 24px;
+  font-size: var(--feature-body);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+}
+
+.feature-tabs-slide .button { margin-top: auto; }
+
+.feature-tabs [data-state='hidden'] { visibility: hidden; }
+.feature-tabs [data-state='leaving'] { pointer-events: none; }
+
+.feature-tabs-photos [data-state='active'] {
+  z-index: 1;
+  animation: feature-tabs-photo-in 0.8s var(--ease-in-out) both;
+}
+.feature-tabs-photos [data-state='leaving'] {
+  animation: feature-tabs-photo-out 0.8s var(--ease-in-out) both;
+}
+.feature-tabs-slide[data-state='active'] { animation: feature-tabs-copy-in 0.8s var(--ease-out) both; }
+.feature-tabs-slide[data-state='leaving'] { animation: feature-tabs-copy-out 0.7s var(--ease-out) both; }
+
+@keyframes feature-tabs-photo-in {
+  from { opacity: 0; transform: translateX(calc(var(--slide-direction) * 32px)) scale(1.04); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes feature-tabs-photo-out {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateX(calc(var(--slide-direction) * -32px)); }
+}
+@keyframes feature-tabs-copy-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes feature-tabs-copy-out {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(-12px); }
+}
+
+.feature-tabs-stage {
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+.feature-tabs:not([data-seen]) > * { opacity: 0; transform: translateY(80px); }
+
+@media (min-width: 768px) {
+  .feature-tabs-stage {
+    display: flex;
+    align-items: center;
+    min-height: clamp(420px, 42vw, 534px);
+    padding-block: 48px;
+  }
+  .feature-tabs-photos { position: absolute; inset: 0 0 0 27%; margin: 0; }
+  /* The panel's width less the 27% it stands outside the photo, and a little more to fade under. */
+  .feature-tabs-whole { --covered: calc(max(60.3%, 360px) - 37% - 24px); --side: transparent; }
+  .feature-tabs-photos .feature-tabs-whole img + img { height: 88%; aspect-ratio: auto; }
+  .feature-tabs[data-flip] .feature-tabs-stage { justify-content: flex-end; }
+  .feature-tabs[data-flip] .feature-tabs-photos { inset: 0 27% 0 0; }
+  .feature-tabs-panel { width: max(44%, 360px); padding: 24px; }
+  .feature-tabs-tabs { margin-bottom: 20px; }
+  .feature-tabs-description { margin: 14px 0 32px; }
+  .feature-tabs-copy { min-height: 220px; }
+}
+
+/* Room for it to fill the height as well. */
+@media (min-width: 1000px) {
+  .feature-tabs-photos .feature-tabs-whole img + img {
+    height: 100%;
+    mask-image: linear-gradient(to right, transparent, #000 12%);
+  }
+}
+
+/* Without photos: the panel alone, filling the space it is in, so that two can stand side by side
+   at one height. */
+.feature-tabs[data-plain] { max-width: none; height: 100%; }
+.feature-tabs[data-plain] .feature-tabs-stage { display: grid; grid-template-rows: 1fr; height: 100%; min-height: 0; padding: 0; }
+.feature-tabs[data-plain] .feature-tabs-panel { display: grid; grid-template-rows: auto 1fr; grid-row: 1; width: 100%; padding: clamp(24px, 2.2vw, 40px); }
+.feature-tabs[data-plain] .feature-tabs-copy { min-height: 200px; }
+
+@media (max-width: 359px) {
+  .feature-tabs[data-plain] .feature-tabs-panel { padding: 20px; }
+  .feature-tabs[data-plain] .feature-tabs-tabs { gap: 12px; }
+  .feature-tabs-panel { padding: 20px; }
+  .feature-tabs-tabs { gap: 16px; margin-bottom: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-tabs *, .feature-tabs *::after { animation: none !important; transition: none !important; }
+  .feature-tabs [data-state='leaving'] { visibility: hidden; }
+  .feature-tabs:not([data-seen]) > * { opacity: 1; transform: none; }
+}

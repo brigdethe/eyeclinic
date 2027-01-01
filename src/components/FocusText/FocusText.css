@@ -1,0 +1,31 @@
+/* `--focus` runs from 0, blurred, to 1, sharp. */
+.focus-word {
+  position: relative;
+  display: inline-block;
+  transform: translateY(calc((1 - var(--focus, 0)) * 0.18em));
+}
+
+/* The empty text after the slash keeps screen readers from reading words twice. */
+.focus-word::before {
+  position: absolute;
+  inset: 0;
+  content: attr(data-word) / '';
+  opacity: calc((1 - var(--focus, 0)) * 0.45);
+  filter: blur(0.14em);
+}
+
+.focus-word > span {
+  opacity: var(--focus, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-text .focus-word,
+  .focus-text .focus-word > span {
+    opacity: 1;
+    transform: none;
+  }
+
+  .focus-word::before {
+    display: none;
+  }
+}

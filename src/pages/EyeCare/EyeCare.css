@@ -1,0 +1,41 @@
+/* The two scans, side by side from tablets up. */
+.eye-care-scans {
+  display: grid;
+  gap: 12px;
+}
+
+.eye-care-scans > * {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .eye-care-scans {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.eye-care-note {
+  max-width: 34em;
+  margin: 0;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.eye-care-note a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.eye-care-note a:hover {
+  opacity: 0.75;
+}
+
+/* The tabs card brings its own heading and entrance, so this only sets the space around it. */
+.eye-care-feature {
+  position: relative;
+  padding: clamp(56px, 7vw, 120px) var(--gutter) clamp(40px, 5vw, 72px);
+}

@@ -1,0 +1,218 @@
+/* In the middle of the screen, over the dimmed page. The dialog has no padding, so a press on
+   it is a press outside the box. */
+.booking-popup {
+  width: min(1000px, 100vw - var(--gutter) * 2);
+  max-width: none;
+  max-height: calc(100dvh - var(--gutter) * 2);
+  margin: auto;
+  padding: 0;
+  overflow: hidden; /* What slides into place must never bring up a scrollbar. */
+  border: 0;
+  border-radius: var(--corner);
+  color: var(--white);
+  background: var(--ink);
+  opacity: 0;
+  transform: translateY(64px);
+  transition: opacity 0.5s var(--ease-soft), transform 0.5s var(--ease-soft);
+}
+
+.booking-popup::backdrop {
+  background: rgb(0 0 0 / 0.55);
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-soft);
+}
+
+.booking-popup[data-open] {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.7s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.booking-popup[data-open]::backdrop {
+  opacity: 1;
+}
+
+.booking-popup-box {
+  position: relative;
+  display: flex;
+  min-height: min(580px, 100dvh - var(--gutter) * 2);
+}
+
+/* The photo is the whole background, with a soft shadow under the words on the left. */
+.booking-popup-photo {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.booking-popup-photo::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgb(0 0 0 / 0.78), rgb(0 0 0 / 0.72) 32%, rgb(0 0 0 / 0.42) 52%, rgb(0 0 0 / 0.08) 72%, transparent 85%);
+  content: '';
+}
+
+.booking-popup img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 122%; /* Moves the face to the right, clear of the words. */
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  transform-origin: 60% 40%;
+}
+
+.booking-popup-words {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  position: relative;
+  width: 56%;
+  padding: 32px;
+}
+
+.booking-popup h2 {
+  margin: 0;
+  font-size: clamp(30px, 3.6vw, 48px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.booking-popup p {
+  max-width: 22em;
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+/* The offer itself, as large as the box allows. */
+.booking-popup .booking-popup-price {
+  max-width: none;
+  margin-bottom: 16px;
+  font-size: clamp(56px, 7.4vw, 92px);
+  line-height: 0.95;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+.booking-popup-price span {
+  display: block;
+  font-size: 24px;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.booking-popup .booking-popup-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.booking-popup :focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+/* The photo settles as the box arrives, and the words rise one after another. */
+.booking-popup img {
+  transform: scale(1.18);
+}
+
+.booking-popup :is(h2, p, .button-large) {
+  opacity: 0;
+  transform: translateY(40px);
+}
+
+.booking-popup[data-open] img {
+  transform: none;
+  transition: transform 1.6s var(--ease-out);
+}
+
+.booking-popup[data-open] :is(h2, p, .button-large) {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.8s var(--delay) var(--ease-out), transform 0.9s var(--delay) var(--ease-out);
+}
+
+.booking-popup h2 { --delay: 0.2s; }
+.booking-popup p { --delay: 0.4s; }
+.booking-popup .booking-popup-price { --delay: 0.3s; }
+.booking-popup .button-large { --delay: 0.5s; }
+
+/* On phones the words are at the foot, and the face is above them. */
+@media (max-width: 767px) and (orientation: portrait) {
+  .booking-popup-box {
+    align-items: end;
+    min-height: min(640px, 100dvh - var(--gutter) * 2);
+  }
+
+  .booking-popup img {
+    width: 100%;
+    height: 74%;
+    object-position: 60% 50%;
+  }
+
+  .booking-popup-photo::after {
+    background: linear-gradient(to top, var(--ink) 27%, rgb(30 33 30 / 0.86) 40%, rgb(30 33 30 / 0.5) 54%, transparent 70%);
+  }
+
+  .booking-popup-words {
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .booking-popup p {
+    margin-bottom: 20px;
+    font-size: 17px;
+  }
+
+  .booking-popup .booking-popup-price {
+    margin-bottom: 12px;
+    font-size: min(19vw, 84px);
+  }
+
+  .booking-popup-price span {
+    font-size: 20px;
+  }
+}
+
+/* A phone on its side has no height to spare. */
+@media (max-height: 500px) {
+  .booking-popup-words {
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .booking-popup h2 {
+    padding-right: 64px;
+    font-size: 24px;
+  }
+
+  .booking-popup .booking-popup-price {
+    margin-bottom: 8px;
+    font-size: 48px;
+  }
+
+  .booking-popup-price span {
+    font-size: 16px;
+  }
+
+  .booking-popup p {
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .booking-popup,
+  .booking-popup :is(img, h2, p, .button-large) {
+    transform: none !important;
+  }
+}

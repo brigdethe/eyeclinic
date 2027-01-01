@@ -1,0 +1,762 @@
+/* The card is as wide as the closing card, with its padding, but on the heroes' green sky, as the
+   user asked: white words and white waves. */
+.booking {
+  --above: clamp(40px, 5vw, 80px);
+  padding: var(--above) 32px clamp(40px, 5vw, 72px);
+  scroll-margin-top: max(0px, 56px - var(--above)); /* A link to it stops with the card clear of the navbar. */
+}
+
+/* `--card` is the height of its tallest step, an open calendar and a long note included, so that it
+   never changes height from step to step. Measure every step again after changing one. */
+.booking-card {
+  --card: 606px;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 32px;
+  min-height: var(--card);
+  padding: 28px;
+  border-radius: var(--corner);
+  color: var(--white);
+  background: var(--green-sky-card);
+  scroll-margin-top: 56px; /* Clear of the navbar, which returns as the page moves up. */
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.booking:not([data-seen]) .booking-card {
+  opacity: 0;
+  transform: translateY(80px);
+}
+
+.booking-card > * {
+  min-width: 0;
+}
+
+/* Behind everything on the card, from its bottom left corner to its top right, as on the closing
+   card. */
+.booking-waves {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  opacity: 0.5; /* Any stronger and the words over them are harder to read. */
+}
+
+.booking-card h2 {
+  max-width: 10em;
+  margin: 0;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+/* How far along the visitor is, at the right edge of the title's line. */
+.booking-card .book-count {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  margin: 0;
+  font-size: 16px;
+  line-height: calc(var(--heading) * 1.1); /* The title's own line, so the two are level. */
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.book-count > :last-child {
+  display: none;
+}
+
+/* The form stands beside the heading where there is room. */
+@media (min-width: 1100px) {
+  .booking-card {
+    --card: 564px;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+    grid-template-rows: none;
+    gap: clamp(32px, 5vw, 96px);
+  }
+
+  .booking-card .book-count {
+    line-height: 1.4; /* Level with the form's first line. */
+  }
+}
+
+@media (max-width: 767px) {
+  .booking {
+    padding-inline: 20px;
+  }
+
+  .booking-card {
+    --card: 608px;
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .booking-card h2 {
+    max-width: none;
+    padding-right: 40px; /* Clear of the count. */
+  }
+
+  .booking-card .book-count {
+    top: 16px;
+    right: 16px;
+    font-size: 14px;
+  }
+
+  /* "Step 1 of 5" is then only read out. */
+  .book-count > :first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .book-count > :last-child {
+    display: inline;
+  }
+}
+
+@media (max-width: 398px) {
+  .booking-card {
+    --card: 632px;
+  }
+}
+
+/* The title takes two lines here. */
+@media (max-width: 389px) {
+  .booking-card {
+    --card: 668px;
+  }
+}
+
+/* A soft green edge round the letters keeps the white lines from running into them. Words on a
+   pill, a button or the calendar have their own background. */
+.booking-card h2,
+.book-count,
+.book-form {
+  text-shadow: 0 0 2px var(--green-deep), 0 0 4px var(--green-deep), 0 0 6px var(--green-deep);
+}
+
+.book-form :is(.button, .book-choice, .book-panel) {
+  text-shadow: none;
+}
+
+/* One question at a time. */
+.book-form {
+  --rule: rgb(255 255 255 / 0.4);
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  container-type: inline-size;
+  margin-inline: -4px; /* Room for the focus rings at its edges. */
+  padding-inline: 4px;
+  overflow-x: clip; /* The steps move across it. */
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.book-form > * {
+  min-width: 0;
+}
+
+.book-form :is(fieldset, legend) {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Read aloud, but not shown, or not until the keyboard reaches it. */
+.book-form :is(.book-hidden, .book-keyboard:not(:focus-visible)) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The answers so far. */
+.book-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin: 0;
+  padding: 0 0 20px;
+  list-style: none;
+}
+
+/* Text links, as everywhere else. */
+.book-form :is(.book-picks, .book-answers) button,
+.book-step > p a {
+  position: relative;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  letter-spacing: inherit;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.book-form :is(.book-picks, .book-answers) button::after {
+  position: absolute;
+  inset: -10px -4px;
+  content: '';
+}
+
+.book-form :is(.book-picks, .book-answers) button:hover,
+.book-step > p a:hover {
+  opacity: 0.75;
+}
+
+.book-step {
+  position: relative;
+  z-index: 1; /* An open calendar lies over what is under this. */
+  grid-row: 2;
+  padding-bottom: 28px;
+}
+
+.book-step h3 {
+  margin: 0;
+  outline: none;
+  font-size: clamp(24px, 2.4vw, 36px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.book-step > p {
+  max-width: 34em;
+  margin: 12px 0 0;
+  font-size: clamp(17px, 1.35vw, 20px);
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.book-step > :is(fieldset, .book-when, .book-fields, .book-answers) {
+  margin-top: 24px;
+}
+
+/* The answers to choose from are pills, each as wide as its words, and ink once chosen. */
+.book-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.book-choice {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--round);
+  color: var(--ink);
+  background: var(--white);
+  font-size: clamp(16px, 1.4vw, 20px);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.4s var(--ease-soft), background-color 0.4s var(--ease-soft), border-color 0.4s var(--ease-soft), opacity 0.4s var(--ease-soft);
+}
+
+.book-choices .book-choice {
+  padding-left: 14px;
+}
+
+.book-choice:has(:checked) {
+  border-color: var(--ink);
+  color: var(--white);
+  background: var(--ink);
+}
+
+.book-choice:has(:disabled) {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* Its mark is the drawn eye without its glint: an outline that gains its iris when chosen. */
+.book-choices input {
+  position: relative;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: 1.4px solid;
+  border-radius: 50%;
+  outline: none;
+  color: inherit;
+  appearance: none;
+  pointer-events: none;
+}
+
+.book-choices input::before {
+  position: absolute;
+  inset: 3px;
+  border-radius: 50%;
+  background: currentColor;
+  transform: scale(0);
+  transition: transform 0.4s var(--ease-soft);
+  content: '';
+}
+
+.book-choices input:checked::before {
+  transform: none;
+}
+
+/* The day and the times have a step each, and do not stretch across a wide card. */
+.book-when {
+  max-width: 360px;
+}
+
+.book-times {
+  max-width: 420px;
+}
+
+/* The day's field opens the calendar, which unrolls under it as the menu does: one edge travels
+   down and back up. The window slides one way and what is in it the other, so it never moves. */
+.book-pick-day {
+  --menu-ease: cubic-bezier(0.4, 0, 0.1, 1); /* Both are the menu's. */
+  --unroll: cubic-bezier(0.22, 1, 0.24, 1);
+  position: relative;
+}
+
+.book-form .book-field.book-day-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: inherit;
+  text-align: left;
+  text-shadow: inherit;
+  cursor: pointer;
+}
+
+.book-day-field svg {
+  flex: none;
+  width: 12px;
+  height: 8px;
+  transition: transform 0.5s var(--menu-ease);
+}
+
+.book-day-field[aria-expanded='true'] svg {
+  transform: rotate(-180deg);
+}
+
+.book-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  left: 0;
+  overflow: clip;
+  border-radius: var(--corner);
+}
+
+.book-panel > div {
+  padding: 12px;
+  border-radius: var(--corner);
+  color: var(--ink);
+  background: var(--white);
+}
+
+.book-panel,
+.book-panel > div {
+  transition: transform 0.9s var(--unroll), visibility 0s;
+}
+
+.book-panel[data-open='false'],
+.book-panel[data-open='false'] > div {
+  visibility: hidden;
+  transform: translateY(-100%);
+  transition: transform 0.45s var(--menu-ease), visibility 0s 0.45s;
+}
+
+.book-panel[data-open='false'] > div {
+  transform: translateY(100%);
+}
+
+.book-month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+}
+
+.book-month p {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: -0.03em;
+}
+
+.book-week,
+.book-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  justify-items: center;
+}
+
+.book-week {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.book-days {
+  grid-auto-rows: 38px;
+  animation: book-month 0.7s var(--ease-out);
+}
+
+@keyframes book-month {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--turn) * 32px));
+  }
+}
+
+.book-day {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  cursor: pointer;
+}
+
+.book-day input {
+  grid-area: 1 / 1;
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  outline: none;
+  appearance: none;
+  pointer-events: none; /* Its label takes the press: see `press` in BookingForm.jsx. */
+  transition: background-color 0.4s var(--ease-soft), border-color 0.4s var(--ease-soft);
+}
+
+.book-day span {
+  grid-area: 1 / 1;
+  pointer-events: none;
+  transition: color 0.4s var(--ease-soft);
+}
+
+.book-day input:checked {
+  background: var(--ink);
+}
+
+.book-day input:checked + span {
+  color: var(--white);
+}
+
+.book-day:has(:disabled) {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.book-times {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.book-times .book-choice {
+  height: 44px;
+  padding: 0 2px;
+  font-size: 15px;
+}
+
+/* The visitor's details: each name with a plain line beside it to write on. The note's is under it. */
+.book-fields {
+  display: grid;
+  gap: 22px 32px; /* Each row has room for a message under it. */
+  max-width: 720px;
+}
+
+.book-fields > * {
+  position: relative;
+  min-width: 0;
+}
+
+.book-line {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.book-form .book-field {
+  display: block;
+  width: 100%;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  outline: none;
+  color: inherit;
+  background: none;
+  font-size: clamp(17px, 1.35vw, 20px); /* Under 16px, phones zoom in. */
+  letter-spacing: -0.02em;
+  text-shadow: inherit;
+  appearance: none;
+  transition: border-color 0.4s var(--ease-soft), box-shadow 0.4s var(--ease-soft);
+}
+
+.book-form textarea.book-field {
+  height: 60px;
+  padding-block: 8px 4px;
+  line-height: 1.3;
+  resize: none; /* The card keeps its height. */
+}
+
+/* The browser's own fill would cover the sky, so it never arrives. */
+.book-form .book-field:autofill {
+  -webkit-text-fill-color: var(--white);
+  caret-color: var(--white);
+  transition: background-color 99999s;
+}
+
+/* What is wrong goes in the space under the line, so that the card keeps its height. */
+.book-form .book-line .book-error {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin: 3px 0 0;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+@media (hover: hover) {
+  .book-choice:not(:has(:disabled)):hover,
+  .book-day:hover input:enabled {
+    border-color: var(--ink);
+  }
+
+  .book-form .book-field:hover {
+    border-color: var(--white);
+  }
+}
+
+.book-form .book-field:is([aria-invalid], [aria-expanded='true']) {
+  border-color: var(--white);
+}
+
+.book-form .book-field:focus-visible {
+  border-color: var(--white);
+  box-shadow: inset 0 -1px var(--white); /* A thicker line. */
+}
+
+fieldset[aria-describedby] .book-choice:not(:has(:disabled)) {
+  border-color: var(--ink);
+}
+
+.book-choice:has(:focus-visible),
+.book-day input:focus-visible,
+.book-form :is(.button, a, .book-picks button, .book-answers button):focus-visible {
+  outline: 2px solid;
+  outline-offset: 2px;
+}
+
+.book-choice:has(:focus-visible),
+.book-form .book-foot :is(.button, .eye-button):focus-visible {
+  outline-color: var(--white);
+}
+
+.book-form .book-error {
+  margin: 12px 0 0;
+}
+
+.book-form .book-error:has(+ .book-choices) {
+  margin: 0 0 12px;
+}
+
+/* The answers to check, in rows with thin lines. */
+.book-answers {
+  max-width: 720px;
+  margin-bottom: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.book-answers > div {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: baseline;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.book-answers dd {
+  margin: 0;
+}
+
+.book-answers dt + dd {
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+/* A long note shows its first two lines, so that the card keeps its height. */
+.book-answers span {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.book-foot {
+  display: flex;
+  grid-row: 3;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 61px; /* The same with a large button or without. */
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+
+/* An open calendar reaches over this, so it makes way. */
+.book-foot {
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.book-step:has(.book-panel[data-open='true']) + .book-foot {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The first step has nothing to show here but the keyboard's button, which takes no room. */
+.book-foot[data-empty] {
+  position: absolute;
+  right: 4px;
+  bottom: 0;
+  z-index: 1;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+}
+
+.book-step:has(+ .book-foot[data-empty]) {
+  padding-bottom: 0;
+}
+
+.book-foot .button {
+  margin-left: auto;
+}
+
+.book-foot .eye-button {
+  color: var(--white);
+}
+
+/* A step leaves the way the visitor is going, and the next follows it in, line by line. */
+.book-step > * {
+  animation: book-arrive 0.8s calc(var(--i, 3) * 0.06s) var(--ease-out) backwards;
+}
+
+.book-step > :nth-child(1) { --i: 0; }
+.book-step > :nth-child(2) { --i: 1; }
+.book-step > :nth-child(3) { --i: 2; }
+
+@keyframes book-arrive {
+  from {
+    opacity: 0;
+    transform: translateX(calc(var(--way) * 56px));
+  }
+}
+
+/* The first step rises with its section instead. */
+.book-step[data-first] > * {
+  animation: none;
+}
+
+.book-step[data-leaving] > * {
+  opacity: 0;
+  transform: translateX(calc(var(--way) * -32px));
+  animation: none;
+  transition: opacity 0.24s var(--ease-soft), transform 0.24s var(--ease-soft);
+}
+
+@media (max-width: 767px) {
+  .book-choices .book-choice {
+    height: 44px;
+  }
+
+  .book-answers > div {
+    padding: 6px 0;
+  }
+
+  .book-answers dt + dd {
+    font-size: 16px;
+  }
+}
+
+/* Narrow phones: smaller month names, and more room for the answers. */
+@container (max-width: 300px) {
+  .book-month p {
+    font-size: 18px;
+  }
+
+  .book-answers > div {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+}
+
+/* The narrowest: the longest service takes two lines, and the month stands above its controls. */
+@container (max-width: 270px) {
+  .book-choices .book-choice {
+    height: auto;
+    min-height: 44px;
+    padding-block: 3px;
+    line-height: 1.15;
+    white-space: normal;
+  }
+
+  .book-month {
+    flex-wrap: wrap;
+    gap: 12px;
+    height: auto;
+  }
+
+  .book-month p {
+    order: -1;
+    width: 100%;
+  }
+}
+
+@container (min-width: 480px) {
+  .book-fields {
+    row-gap: 32px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .book-fields > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .booking-card,
+  .booking:not([data-seen]) .booking-card {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .book-form * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

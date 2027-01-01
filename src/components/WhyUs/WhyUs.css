@@ -1,0 +1,29 @@
+/* On the same white as the services above, so the two read as one calm stretch. */
+.why-us {
+  padding: clamp(56px, 7vw, 120px) var(--gutter) clamp(40px, 5vw, 72px);
+}
+
+/* Positioned, because useFocusOnRise measures its words from here. */
+.reasons,
+.programs-title {
+  position: relative;
+}
+
+.reasons h2,
+.programs-title {
+  margin: 0;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.reasons .accordion {
+  margin-top: clamp(48px, 4vw, 64px);
+}
+
+.why-us .programs-title {
+  margin: clamp(80px, 9vw, 144px) 0 0;
+}
+

@@ -1,0 +1,96 @@
+/* The page's own sections, on the home page's white. Above the two skies, which reach in behind
+   the first and the last. */
+.page-body {
+  position: relative;
+  z-index: 1;
+  padding-top: calc(var(--eye-size) * 0.6); /* The eye hangs this far into it. */
+}
+
+/* One section: a heading with a few words, then its content. `data-layout` puts the content
+   beside the heading, as in the home page's questions, or under it. The spacing and sizes are
+   the home page's. */
+.page-section {
+  position: relative;
+  display: grid;
+  gap: clamp(32px, 4vw, 64px);
+  padding: clamp(56px, 7vw, 120px) var(--gutter) clamp(40px, 5vw, 72px);
+}
+
+/* The eye already gives the first one room. */
+:where(.page-body > :first-child).page-section {
+  padding-top: clamp(40px, 5vw, 80px);
+}
+
+.page-section > * {
+  min-width: 0;
+}
+
+.page-section-header h2 {
+  max-width: 16em;
+  margin: 0;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.page-section-header p {
+  max-width: 34em;
+  margin: 20px 0 0;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.page-section-header .button {
+  margin-top: 28px;
+}
+
+/* The heading stays beside the content while it scrolls. */
+@media (min-width: 768px) {
+  .page-section[data-layout='beside'] {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+    align-items: start;
+    gap: clamp(32px, 6vw, 112px);
+  }
+
+  .page-section[data-layout='beside'] .page-section-header {
+    position: sticky;
+    top: 80px;
+  }
+}
+
+/* The section rises into place, the heading first. */
+.page-section > * {
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.page-section > :not(.page-section-header) {
+  transition-delay: 0.1s;
+}
+
+.page-section:not([data-seen]) > * {
+  opacity: 0;
+  transform: translateY(64px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-section > *,
+  .page-section:not([data-seen]) > * {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* What still has to come from the clinic. Only the development site shows these. */
+.page-draft {
+  padding: 16px;
+  border: 1px dashed var(--ink);
+  border-radius: var(--corner);
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}

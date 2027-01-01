@@ -1,0 +1,74 @@
+/* Clip the colour, not the control: its larger tap area and focus ring stay intact. */
+.button-surface {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.button-surface::before {
+  position: absolute;
+  /* The tall ellipse gives the approved broad, shallow edge. */
+  top: -150%;
+  left: -50%;
+  width: 200%;
+  height: 400%;
+  border-radius: 50%;
+  background: var(--button-fill);
+  transform: translateX(-76%);
+  content: '';
+}
+
+.button-label {
+  position: relative;
+  color: inherit;
+  transition: color 0.3s 0.3s cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+
+.button[data-fill]:not(:disabled):not([aria-disabled='true']):hover {
+  opacity: 1;
+}
+
+.button[data-fill='enter'] .button-label {
+  color: var(--button-fill-text);
+  transition-delay: 0s;
+  transition-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+}
+
+.button[data-fill='enter'] .button-surface::before {
+  animation: button-fill-in 0.6s cubic-bezier(0.645, 0.045, 0.355, 1) both;
+}
+
+.button[data-fill='leave'] .button-surface::before {
+  animation: button-fill-out 0.6s cubic-bezier(0.645, 0.045, 0.355, 1) both;
+}
+
+.button[data-fill]:is(:disabled, [aria-disabled='true']) {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes button-fill-in {
+  from { transform: translateX(-76%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes button-fill-out {
+  from { transform: translateX(0); }
+  to { transform: translateX(76%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button[data-fill] .button-label {
+    transition: none;
+  }
+
+  .button[data-fill] .button-surface::before {
+    animation: none;
+  }
+
+  .button[data-fill='enter'] .button-surface::before {
+    transform: translateX(0);
+  }
+}

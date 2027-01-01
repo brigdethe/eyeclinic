@@ -1,0 +1,194 @@
+/* The reviews are after the closing section of Mem, whose picture the user sent. The heading,
+   columns and spacing are the questions' below it, as the user asked: keep the two alike. */
+.testimonials {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
+  align-items: start;
+  gap: clamp(32px, 6vw, 112px);
+  padding: clamp(56px, 7vw, 120px) var(--gutter) clamp(40px, 5vw, 72px);
+  overflow: clip; /* The row of reviews reaches a little past the screen on phones. */
+}
+
+.testimonials h2 {
+  margin: 0 0 28px;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.testimonials-reviews {
+  min-width: 0; /* Or the row of reviews would stretch it past the screen. */
+}
+
+/* One review wide, to swipe, and soft at the edges so that no words are cut off sharply as
+   they pass. Its padding gives the fade room outside the column. */
+.testimonials-quotes {
+  --fade: 24px;
+  position: relative; /* The reviews' places are measured from here. */
+  display: flex;
+  gap: calc(var(--fade) * 2);
+  margin: 0 calc(var(--fade) * -1);
+  padding: 0 var(--fade);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  mask-image: linear-gradient(to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+}
+
+.testimonials-quotes::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonials blockquote {
+  flex: none;
+  width: 100%;
+  margin: 0;
+  scroll-snap-align: center;
+  scroll-snap-stop: always; /* One swipe, one review. */
+}
+
+/* What each came for. They lie on top of each other, so nothing changes height. */
+.testimonials-stack {
+  display: grid;
+}
+
+.testimonials-stack > * {
+  grid-area: 1 / 1;
+  margin: 0;
+}
+
+.testimonials blockquote {
+  font-size: clamp(22px, 2.3vw, 40px);
+  line-height: 1.17;
+  letter-spacing: -0.04em;
+  text-wrap: pretty;
+}
+
+.testimonials-stack p {
+  position: relative;
+  width: max-content;
+  font-size: clamp(16px, 1.15vw, 19px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+
+/* The old one lifts away, then the new one rises into its place. */
+.testimonials-stack > [data-active='true'] {
+  transition: opacity 0.6s 0.18s var(--ease-out), transform 0.8s 0.18s var(--ease-out), visibility 0s;
+}
+
+.testimonials-stack > [data-active='false'] {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.22s var(--ease-soft), transform 0s 0.22s, visibility 0s 0.22s;
+}
+
+.testimonials-line {
+  position: relative;
+  height: 1px;
+  margin: clamp(28px, 3.4vw, 56px) 0 28px;
+  background: var(--ink);
+}
+
+/* The logo's eye glides along the line to the name of the person being read. The page's own
+   colour behind it keeps the line from running through it. */
+.testimonials-eye {
+  position: absolute;
+  top: -14px;
+  left: -14px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--paper);
+  transform: translateX(var(--eye, 48px));
+}
+
+/* It looks along the line as it goes, and down at the name once there. */
+.testimonials-eye .drawn-eye-iris {
+  --side: max(var(--look, 0), var(--look, 0) * -1);
+  transform: translate(calc(var(--look, 0) * 19%), calc((1 - var(--side)) * 19%));
+}
+
+.testimonials-names {
+  position: relative; /* The eye's place is measured from here. */
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.testimonials-names button {
+  position: relative;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  background: none;
+  font-size: clamp(16px, 1.35vw, 22px);
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  opacity: 0.4;
+  cursor: pointer;
+  transition: opacity 0.5s var(--ease-soft);
+}
+
+/* Small to look at, but still a 44px-tall target for a finger. */
+.testimonials-names button::after {
+  position: absolute;
+  inset: -12px -8px;
+  content: '';
+}
+
+.testimonials-names [aria-pressed='true'] {
+  opacity: 1;
+}
+
+.testimonials :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .testimonials-names [aria-pressed='false']:hover {
+    opacity: 0.7;
+  }
+}
+
+/* One above the other on phones. */
+@media (max-width: 767px) {
+  .testimonials {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* First names alone, so that all of them fit under the line. */
+  .testimonials-names span {
+    display: none;
+  }
+}
+
+/* The two halves rise as the section arrives. */
+.testimonials-title,
+.testimonials-reviews {
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.testimonials-reviews {
+  transition-delay: 0.12s;
+}
+
+.testimonials:not([data-seen]) :is(.testimonials-title, .testimonials-reviews) {
+  opacity: 0;
+  transform: translateY(64px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonials * {
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}

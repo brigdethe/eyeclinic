@@ -1,0 +1,48 @@
+/* The options start just under the hero's glasses, whose shadow ends 0.204 of their width into the
+   page, which already leaves 0.6 of the eye's size. */
+.page-body > .picker {
+  padding-top: calc(var(--glasses) * 0.204 - var(--eye-size) * 0.6 + 28px);
+}
+
+/* The green photo, for PhotoSection. Its frames lie to the left, so on wide screens the details
+   are in the empty green at the bottom right. */
+.photo-section[data-photo='eyewear-green'] {
+  color: var(--white);
+}
+
+/* Keeps the letters clear on the pale veins of the leaves. */
+.photo-section[data-photo='eyewear-green'] h2 {
+  text-shadow: 0 0 20px rgb(0 0 0 / 0.4);
+}
+
+@media (orientation: landscape) {
+  .photo-section[data-photo='eyewear-green'] .photo-section-details {
+    align-self: flex-end;
+    width: min(24em, 29vw);
+  }
+
+  .photo-section[data-photo='eyewear-green'] .photo-section-details p {
+    max-width: none;
+  }
+}
+
+/* A phone on its side: wider words and a higher photo, to stay below the frame on the right. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .photo-section[data-photo='eyewear-green'] .photo-section-details {
+    width: 31vw;
+  }
+
+  .photo-section[data-photo='eyewear-green'] img {
+    object-position: 50% 90%;
+  }
+}
+
+@media (orientation: portrait) {
+  .photo-section[data-photo='eyewear-green'] img {
+    object-position: 0 50%; /* Keeps two whole pairs in view. */
+  }
+
+  .photo-section[data-photo='eyewear-green'] picture::after {
+    background: var(--foot);
+  }
+}

@@ -1,0 +1,161 @@
+/* The hero's scroll movement. `--p` runs from 0 at the top to 1 when the eye docks;
+   useHeroScroll.js sets it, along with the distances `--leave`, `--rise`. */
+
+/* Behind the words. They cross the first screen, and the extra height lets them swing out
+   below its bottom left corner. */
+.hero-waves {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150svh;
+  color: var(--white);
+  pointer-events: none;
+}
+
+/* Leaves faster than the page, so it is gone by the time the statement settles. */
+.hero-head {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: 100%;
+  transform: translateY(calc(var(--p, 0) * var(--leave, 0px) * -1));
+}
+
+/* Hang below their text without moving it off centre. */
+.hero-buttons {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 8px;
+  justify-items: center; /* Each button is only as wide as its label. */
+  margin-top: min(40px, 5svh);
+  transform: translateX(-50%);
+}
+
+.hero-statement .hero-buttons {
+  margin-top: min(24px, 3svh);
+}
+
+/* A phone on its side has no height to spare for a stack. */
+@media (max-width: 767px) and (orientation: portrait) {
+  .hero-buttons {
+    grid-auto-flow: row;
+  }
+
+  /* Meets the next button's tap area halfway across the gap. */
+  .hero-buttons .button::after {
+    inset: -4px -12px;
+  }
+}
+
+/* The first pair arrives with the headline. The second comes with the last line. */
+.hero-head .hero-buttons {
+  transition: opacity 0.8s 0.85s var(--ease-soft), transform 0.8s 0.85s var(--ease-soft);
+}
+
+:is([data-phase='intro'], [data-phase='loading'], [data-phase='swap']) .hero-head .hero-buttons {
+  opacity: 0;
+  transform: translate(-50%, 32px);
+}
+
+.hero-statement .hero-buttons {
+  opacity: var(--focus, 0);
+  transform: translate(-50%, calc((1 - var(--focus, 0)) * 16px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-buttons {
+    transform: translateX(-50%) !important;
+  }
+
+  .hero-statement .hero-buttons {
+    opacity: 1;
+  }
+}
+
+/* Waits in the lower half screen, and rises a little faster than the page so that it
+   is centred on screen exactly as the hero ends. */
+.hero-statement {
+  position: relative;
+  transform: translateY(calc(var(--p, 0) * var(--rise, 0px) * -1));
+}
+
+/* Each part of the address stays on one line. */
+.hero-address {
+  white-space: nowrap;
+}
+
+/* The underline comes into focus with the words. Each word draws its own part and the
+   link draws the spaces, because an underline does not reach into the word boxes. */
+.hero-statement p a {
+  color: inherit;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.hero-statement p a,
+.hero-statement p a .focus-word > span {
+  text-decoration: underline rgb(255 255 255 / var(--focus, 0));
+  text-decoration-thickness: 0.035em;
+  text-underline-offset: 0.14em;
+}
+
+.hero-statement p a:hover {
+  opacity: 0.75;
+}
+
+.hero-statement p a:focus-visible,
+.hero-buttons .button:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+/* The eye rides in a stage pinned to the screen for the hero's scroll, then leaves with the
+   page. */
+.hero-track {
+  position: absolute;
+  z-index: 3; /* Above the text, the next section and the preloader, whose O it replaces. */
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+}
+
+/* Its dock is across the hero's end: a third above it and two thirds over the next section,
+   which is 0.35 of its box, as the outline spans 90% of that. It starts in its place in the
+   headline, `--eye-x` from the middle of the page, and joins its dock as `--p` reaches 1.
+   The headline is centred on screen, and the eye is on the middle one of its three lines. */
+.hero-eye {
+  --travel: calc(50svh + var(--eye-size) * 0.15);
+  position: absolute;
+  top: calc(100% - var(--eye-size) * 0.35);
+  left: calc(50% - var(--eye-size) / 2);
+  width: var(--eye-size);
+  height: var(--eye-size);
+  transform: translate(
+    calc((1 - var(--p, 0)) * var(--eye-x, 0px)),
+    calc((var(--p, 0) - 1) * var(--travel))
+  );
+}
+
+/* It waits in the middle of the page as the preloader's O, then moves to its place as it
+   expands. Timed with the eyeball in Preloader.css. */
+:is([data-phase='intro'], [data-phase='loading'], [data-phase='swap']) .hero-eye {
+  translate: calc(var(--eye-x, 0px) * -1) 0;
+}
+
+[data-phase='reveal'] .hero-eye {
+  transition: translate 0.75s 0.2s var(--ease-in-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-phase='reveal'] .hero-eye {
+    transition: translate 0s 0.6s;
+  }
+}

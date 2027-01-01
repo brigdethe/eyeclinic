@@ -1,0 +1,146 @@
+.stat-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  min-width: 0;
+  aspect-ratio: 1;
+  padding: 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  color: var(--ink);
+  background: var(--white);
+  outline-offset: 4px;
+}
+
+.stat-card:focus-visible {
+  outline: 2px solid var(--ink);
+}
+
+.stat-card__surface {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: var(--stat-liquid-blue);
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity 0.4s var(--ease-soft), transform 0.8s var(--ease-in-out);
+}
+
+.stat-card__surface canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.stat-card__value,
+.stat-card__description {
+  position: relative;
+  margin: 0;
+  transition: color 0.5s var(--ease-soft);
+}
+
+.stat-card__value {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: clamp(48px, 7.2vw, 92px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.stat-card__suffix {
+  padding-top: 4px;
+  font-size: 0.35em;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.stat-card__description {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+}
+
+.stat-card__description p {
+  margin: 0;
+}
+
+.stat-card[data-active] {
+  color: var(--white);
+}
+
+.stat-card[data-active] .stat-card__description {
+  text-shadow: 0 1px 2px color-mix(in srgb, var(--ink) 65%, transparent);
+}
+
+.stat-card[data-active] .stat-card__value {
+  text-shadow: 0 1px 4px color-mix(in srgb, var(--ink) 25%, transparent);
+}
+
+.stat-card[data-active] .stat-card__surface {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Optional joined row, like the reference. Each card also works by itself. */
+.stat-card-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stat-card-group > .stat-card {
+  border-radius: 0;
+}
+
+.stat-card-group > .stat-card + .stat-card {
+  border-left: 0;
+}
+
+.stat-card-group > .stat-card:first-child {
+  border-radius: var(--corner) 0 0 var(--corner);
+}
+
+.stat-card-group > .stat-card:last-child {
+  border-radius: 0 var(--corner) var(--corner) 0;
+}
+
+/* The reference becomes compact, centred facts on tablet and phone. */
+@media (max-width: 1199px) {
+  .stat-card-group { grid-template-columns: 1fr; }
+
+  .stat-card {
+    align-items: center;
+    gap: 16px;
+    aspect-ratio: auto;
+    padding: 40px 24px;
+    text-align: center;
+  }
+
+  .stat-card__value { font-size: 64px; }
+  .stat-card__description { max-width: 60ch; }
+
+  .stat-card-group > .stat-card + .stat-card {
+    border-left: 1px solid var(--line);
+    border-top: 0;
+  }
+
+  .stat-card-group > .stat-card:first-child {
+    border-radius: var(--corner) var(--corner) 0 0;
+  }
+
+  .stat-card-group > .stat-card:last-child {
+    border-radius: 0 0 var(--corner) var(--corner);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-card__surface { transform: none; transition: none; }
+  .stat-card__value, .stat-card__description { transition: none; }
+}

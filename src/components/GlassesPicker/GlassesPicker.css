@@ -1,0 +1,355 @@
+/* The options, under the hero's glasses, which hang over the top of this section. */
+.picker {
+  position: relative;
+  z-index: 2; /* An open panel may reach over the section below. */
+  display: grid;
+  justify-items: center;
+  gap: clamp(20px, 2.8svh, 32px);
+  padding: 0 var(--gutter) clamp(56px, 7vw, 120px);
+}
+
+.picker h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+/* The picture has empty space above and below the glasses, which is left out: this is 330 of its
+   450 units tall, from the 70th. */
+.picker-glasses {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1100 / 330;
+}
+
+.picker-glasses :is(svg, img) {
+  position: absolute;
+  top: calc(-100% * 70 / 330);
+  left: 0;
+  width: 100%;
+  height: calc(100% * 450 / 330);
+}
+
+/* Each colour lies over the last and fades in, which then goes, so the glasses are never see-through
+   on the way. */
+.picker-glasses img,
+.picker-lens {
+  opacity: 0;
+  transition: opacity 0s 0.6s;
+}
+
+.picker-glasses img[data-on] {
+  z-index: 1;
+  opacity: 1;
+  transition: opacity 0.6s var(--ease-soft);
+}
+
+/* The lenses are see-through, so they cross over instead. */
+.picker-lens {
+  transition: opacity 0.6s var(--ease-soft);
+}
+
+.picker-lens[data-on] {
+  opacity: 1;
+}
+
+/* Where they stand. */
+.picker-shadow {
+  position: absolute;
+  bottom: 1%;
+  right: 0;
+  left: 0;
+  height: 15%;
+  background: radial-gradient(closest-side, rgb(30 33 30 / 0.2), rgb(30 33 30 / 0.07) 55%, transparent);
+}
+
+/* Frame and Lenses: two buttons, each with a panel that unrolls under them as the menu does. */
+.picker-controls {
+  --menu-ease: cubic-bezier(0.4, 0, 0.1, 1); /* Both are the menu's. */
+  --unroll: cubic-bezier(0.22, 1, 0.24, 1);
+  position: relative;
+  z-index: 1; /* Over the words below. */
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Each is the colour chosen in it, so what sweeps over it is ink, which is none of them. Its two
+   words roll past each other, as the menu's do. */
+.picker .picker-toggle {
+  --button-fill: var(--ink);
+  --button-fill-text: var(--white);
+}
+
+.picker-toggle .button-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.picker-names {
+  display: grid;
+  justify-items: center;
+}
+
+/* Down for more, and up to close. */
+.picker-toggle svg {
+  width: 11px;
+  height: 8px;
+  transition: transform 0.5s var(--menu-ease);
+}
+
+.picker-toggle[aria-expanded='true'] svg {
+  transform: rotate(-180deg);
+}
+
+.picker-names > span {
+  grid-area: 1 / 1;
+  transition: transform 0.5s var(--menu-ease), opacity 0.3s var(--menu-ease);
+}
+
+.picker-toggle[aria-expanded='false'] .picker-names > span:last-child {
+  opacity: 0;
+  transform: translateY(60%);
+}
+
+.picker-toggle[aria-expanded='true'] .picker-names > span:first-child {
+  opacity: 0;
+  transform: translateY(-60%);
+}
+
+/* One edge travels down and back up again. The window slides down while what is in it slides up by
+   as much, so the panel itself never moves. */
+.picker-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: calc(50% - min(372px, 100%) / 2);
+  width: min(372px, 100%);
+  overflow: clip;
+  border-radius: var(--corner);
+}
+
+.picker-panel > div {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--corner);
+  background: var(--white);
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+}
+
+.picker-panel[data-open='true'] {
+  z-index: 1;
+}
+
+.picker-panel,
+.picker-panel > div {
+  transition: transform 0.9s var(--unroll), visibility 0s;
+}
+
+.picker-panel[data-open='false'],
+.picker-panel[data-open='false'] > div {
+  visibility: hidden;
+  transform: translateY(-100%);
+  transition: transform 0.55s var(--menu-ease), visibility 0s 0.55s;
+}
+
+.picker-panel[data-open='false'] > div {
+  transform: translateY(100%);
+}
+
+/* What is in it rises into place just ahead of that edge. */
+.picker-panel fieldset {
+  transition: transform 0.8s var(--unroll);
+}
+
+.picker-panel fieldset + fieldset {
+  transition-delay: 0.05s;
+}
+
+.picker-panel[data-open='false'] fieldset {
+  transform: translateY(32px);
+  transition: transform 0s 0.55s;
+}
+
+.picker fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.picker legend {
+  padding: 0 0 6px;
+  color: rgb(30 33 30 / 0.68);
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+/* The kinds of lens: pills as wide as their words, and ink once chosen, as in the booking form. */
+.picker-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 4px;
+}
+
+.picker-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: var(--control);
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--round);
+  background: var(--white);
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.4s var(--ease-soft), background-color 0.4s var(--ease-soft), border-color 0.4s var(--ease-soft);
+}
+
+/* Small to look at, but still a 44px-tall target for a finger. */
+.picker-pill::after {
+  position: absolute;
+  inset: -8px 0;
+  content: '';
+}
+
+.picker-pill input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  appearance: none;
+  clip-path: inset(50%);
+}
+
+.picker-pill:has(:checked) {
+  border-color: var(--ink);
+  color: var(--white);
+  background: var(--ink);
+}
+
+/* Each colour with its name under it. */
+.picker-swatches {
+  display: flex;
+  gap: 20px;
+}
+
+/* Ten colours stand five to a row. */
+.picker-swatches:has(:nth-child(6)) {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px 0;
+}
+
+.picker-swatch {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding-top: 4px; /* Room for the ring. */
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+}
+
+.picker-swatch input {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border-radius: 50%;
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--line);
+  appearance: none;
+  cursor: inherit;
+}
+
+/* A 44px-wide target for a finger. */
+.picker-swatch::after {
+  position: absolute;
+  inset: 0 -7px;
+  content: '';
+}
+
+/* The chosen one gains a ring. */
+.picker-swatch input::after {
+  position: absolute;
+  inset: -3px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.4s var(--ease-soft), transform 0.4s var(--ease-soft);
+  content: '';
+}
+
+.picker-swatch input:checked::after {
+  opacity: 1;
+  transform: none;
+}
+
+.picker-swatch input:focus-visible,
+.picker-pill:has(:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .picker-pill:hover {
+    border-color: var(--ink);
+  }
+
+  .picker-swatch:hover input::after {
+    opacity: 0.5;
+    transform: none;
+  }
+
+  .picker-swatch:hover input:checked::after {
+    opacity: 1;
+  }
+}
+
+/* What is chosen, straight under the glasses. */
+.picker-words {
+  margin: 0;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+/* It rises into place as it arrives. */
+.picker > * {
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.picker:not([data-seen]) > * {
+  opacity: 0;
+  transform: translateY(64px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .picker:not([data-seen]) > * {
+    opacity: 1;
+    transform: none;
+  }
+
+  .picker > *,
+  .picker-glasses *,
+  .picker *,
+  .picker *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

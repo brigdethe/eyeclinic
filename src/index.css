@@ -1,0 +1,395 @@
+@import './sky.css';
+
+@font-face {
+  font-family: Haffer;
+  src: url('/fonts/Haffer-Latin.woff') format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  font-family: Haffer, 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 400;
+  font-synthesis: none; /* Haffer comes in one weight here, so never fake a bold. */
+  color: var(--ink);
+  background: var(--white);
+  color-scheme: light;
+
+  /* Shared design values. AGENTS.md says when to use each. */
+  --ink: #1e211e;
+  --white: #fff;
+  --paper: #fbfcf5;
+  --line: rgb(30 33 30 / 0.16); /* Thin lines on pale sections. */
+  --button-text: #42601d;
+  --logo-green: #79a141;
+  --logo-blue: #38abc6;
+
+  /* The stat card's reference palette, requested separately from the green site. */
+  --stat-liquid-blue: #57a1f4;
+  --stat-liquid-pearl: #f1f4f2;
+  --stat-liquid-violet: #bba9eb;
+
+  /* Sky blue for Kiddie Eyecare; VisionCare shares the hero's deepest green. */
+  --feature-panel-blue: #87ceeb;
+  --feature-panel-green: var(--green-deep);
+  --feature-title: clamp(26px, 2.7vw, 44px);
+  --feature-body: 16px;
+
+  --gutter: 24px;
+  --control: 28px;
+  --round: 999px;
+  --corner: 8px;
+  --heading: clamp(30px, 3.8vw, 60px); /* Every section's heading. */
+
+  --ease-out: cubic-bezier(0.2, 0.75, 0.15, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.2, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.1, 1);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: 12px;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* The one button style. It inverts inside anything marked data-on="pale". */
+.button {
+  --button-fill: var(--blue-deep);
+  --button-fill-text: var(--white);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: var(--control);
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--round);
+  color: var(--button-text);
+  background: var(--white);
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.5s var(--ease-soft), background-color 0.5s var(--ease-soft), opacity 0.4s var(--ease-soft);
+}
+
+/* For the main actions in a section. Eases down to the small size on short screens. */
+.button-large {
+  height: clamp(var(--control), 5.6svh, 40px);
+  padding: 0 18px;
+  font-size: 16px;
+}
+
+/* Small to look at, but still a 44px-tall target for a finger. */
+.button::after {
+  position: absolute;
+  inset: -8px 0;
+  content: '';
+}
+
+[data-on='pale'] .button {
+  --button-fill: var(--green-deep);
+  --button-fill-text: var(--white);
+  color: var(--white);
+  background: var(--ink);
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+/* Hold the page still under the preloader. The gutter stops the scrollbar's
+   coming and going from shifting the layout. */
+html {
+  scrollbar-gutter: stable;
+}
+
+html:has(main:is([data-phase='intro'], [data-phase='loading'], [data-phase='swap'])) {
+  overflow: hidden;
+}
+
+/* Links to a section glide there. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(main[data-phase='done']) {
+    scroll-behavior: smooth;
+  }
+}
+
+#root,
+main {
+  min-height: 100vh;
+}
+
+#root {
+  background: var(--paper); /* Behind the footer, which lets the sky through. */
+}
+
+main {
+  position: relative;
+  min-height: 100svh;
+  background: var(--paper);
+}
+
+/* A large centred paragraph, such as the one that ends the hero. */
+.statement {
+  max-width: min(17em, 91vw);
+  font-size: min(4.7vw, 6.3svh);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.statement p {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .statement {
+    font-size: min(7.2vw, 4.5svh);
+    text-wrap: pretty;
+  }
+}
+
+/* A sky behind a section, reaching past it into the white one beside it. The grain is too
+   fine to see, but stops so long a gradient from showing bands. */
+.sky {
+  position: absolute;
+  inset: 0;
+  isolation: isolate; /* Keeps the grain's blending to the sky itself. */
+  pointer-events: none;
+}
+
+.sky::after {
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.5 0 0 0 -.25 1.5 0 0 0 -.25 1.5 0 0 0 -.25 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: soft-light;
+  opacity: 0.12;
+  content: '';
+}
+
+.sky-green {
+  bottom: calc(var(--green-overlap) * -1);
+  background: var(--green-sky);
+}
+
+.sky-blue {
+  top: calc(var(--blue-overlap) * -1);
+  background: var(--blue-sky);
+}
+
+/* The grain fades with the sky, or its end would show on the white as a faint edge. */
+.sky-blue::after {
+  mask-image: linear-gradient(transparent, #000 20%, #000 75%, transparent);
+}
+
+/* The side nearer the sun is paler, as in any real sky. */
+.sky-blue::before {
+  position: absolute;
+  inset: 0;
+  background: var(--blue-sky-lit);
+  mask-image: linear-gradient(to left, #000, rgb(0 0 0 / 0.84) 20%, rgb(0 0 0 / 0.5) 50%, rgb(0 0 0 / 0.16) 80%, transparent);
+  content: '';
+}
+
+/* The headline and the eye. On `main`, because the next section makes room for the eye. */
+main {
+  /* The width limit fits the longest line, "healthy (eyes) and". The height limit keeps
+     the headline clear of the navbar and its buttons on screen. */
+  --text-size: min(13.5vw, 21.3svh);
+  --eye-size: calc(var(--text-size) * 1.5);
+  --eye-row: 1.24em; /* Its line is taller than the others, to keep it off the letters. */
+  --gap: 0.1em; /* Between the eye and the words beside it. */
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  /* The height past one screen is the scroll distance of the eye's journey: less
+     makes it rush. The first row is one screen less the padding, which centres the
+     headline in the first screen; the statement gets the rest. */
+  grid-template-rows: minmax(94svh, auto) 78svh;
+  align-content: start;
+  place-items: center;
+  min-height: 175svh;
+  padding: 3svh 4.5vw 0;
+  overflow-x: clip; /* Words waiting behind their masks must not widen the page. */
+  color: var(--white);
+}
+
+/* On upright screens "and" moves down to the last line, which makes room for larger letters. */
+@media (orientation: portrait) {
+  main {
+    --text-size: min(19.6vw, 16svh);
+    --eye-size: calc(var(--text-size) * 1.75); /* A small screen needs a bigger eye. */
+    --eye-row: 1.44em;
+    --gap: 0.05em;
+  }
+
+  .hero {
+    padding-inline: 3vw;
+  }
+}
+
+.hero-title {
+  margin: 0;
+  font-size: var(--text-size);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.upright-break {
+  display: none;
+}
+
+/* Keeps the eye's place in the sentence, level with the middle of the capitals. The margins take back the
+   spaces beside it and leave gaps that look even. The eye itself is in Hero.css. */
+.hero-eye-slot {
+  --space: 0.172em;
+  display: inline-block;
+  width: var(--eye-size);
+  height: var(--eye-row);
+  margin-inline: calc(var(--gap) + 0.045em - var(--space)) calc(var(--gap) - 0.05em - var(--space));
+  vertical-align: calc(0.35em - var(--eye-row) / 2);
+}
+
+@media (orientation: portrait) {
+  .hero-eye-slot {
+    margin-right: -0.08em; /* It ends the line: this is the empty rim of its box. */
+  }
+
+  .wide-break {
+    display: none;
+  }
+
+  .upright-break {
+    display: inline;
+  }
+}
+
+/* Read aloud, but not shown. */
+.hero-eye-slot span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Headline entrance: each word waits behind its mask, then moves out from the
+   3D eye as the eye expands. App.jsx sets `data-phase`. */
+.hero-word,
+.hero-word > span {
+  display: inline-block;
+}
+
+/* Words on the eye's line slide out from behind it, together, so they all travel the
+   width of the words on their side (`--left`, `--right`). `--between` is what stands
+   between a word and the eye. The masks leave room for the tails of p, y and g, and the
+   lower lines' start at their tallest letter. */
+.hero-word {
+  --left: 3.4em;
+  --right: 1.8em;
+  --between: 0em;
+  --to-centre: calc(var(--gap) + var(--eye-size) / 2 + 0.1em);
+  --reach: calc((var(--between) + var(--to-centre) - 0.1em) * -1);
+}
+
+@media (orientation: landscape) {
+  .wide-below { --hidden: translateY(125%); --mask: inset(-0.1em); }
+  .wide-above { --hidden: translateY(-125%); --mask: inset(0.1em -0.1em -0.1em); }
+  .wide-right { --hidden: translateX(calc(var(--left) + var(--to-centre))); --mask: inset(-0.1em var(--reach) -0.1em -0.1em); }
+  .wide-left { --hidden: translateX(calc((var(--right) + var(--to-centre)) * -1)); --mask: inset(-0.1em -0.1em -0.1em var(--reach)); }
+}
+
+@media (orientation: portrait) {
+  .upright-below { --hidden: translateY(125%); --mask: inset(-0.1em); }
+  .upright-above { --hidden: translateY(-125%); --mask: inset(0.1em -0.1em -0.1em); }
+  .upright-right { --hidden: translateX(calc(var(--left) + var(--to-centre))); --mask: inset(-0.1em var(--reach) -0.1em -0.1em); }
+}
+
+[data-phase]:not([data-phase='done']) .hero-word {
+  clip-path: var(--mask);
+}
+
+:is([data-phase='intro'], [data-phase='loading'], [data-phase='swap']) .hero-word > span {
+  transform: var(--hidden);
+}
+
+[data-phase='reveal'] .hero-word > span {
+  transition: transform 0.95s var(--delay, 0.5s) var(--ease-out);
+}
+
+/* The eye has further to go on wide screens, so the words wait until it covers the
+   point they come out from. All end within App.jsx's REVEAL_TIME. */
+@media (orientation: landscape) {
+  .hero-word { --delay: 0.66s; }
+  .wide-below { --delay: 0.7s; }
+  .wide-above { --delay: 0.74s; }
+}
+
+@media (orientation: portrait) {
+  .upright-below { --delay: 0.6s; }
+  .upright-above { --delay: 0.68s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is([data-phase='intro'], [data-phase='loading'], [data-phase='swap']) .hero-word > span {
+    opacity: 0;
+    transform: none;
+  }
+
+  [data-phase='reveal'] .hero-word > span {
+    transition: opacity 0.6s 0.6s;
+  }
+}
+
+.eyeball {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: var(--eye-size);
+  aspect-ratio: 1;
+}
+
+.drawn-eye {
+  position: absolute;
+  inset: 0;
+}
+
+.drawn-eye svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* The 3D eye spans 90.1% of its canvas; the drawn eye matches it. */
+.eyeball .drawn-eye {
+  inset: 4.95%;
+}
+
+.eyeball canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}

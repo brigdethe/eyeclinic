@@ -1,0 +1,263 @@
+/* A photo, one screen tall on every screen, that scrolls slower than the page, after the "hands
+   that feed us" section of omariomari2.github.io/Go-Shop. The words are down the left side. */
+.photo-section {
+  --lag: 0.24; /* How much slower than the page the photo scrolls. */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 100svh;
+  padding: min(6vw, 11svh) var(--gutter) min(2vw, 4svh); /* The text stays low, on the pale floor. */
+  overflow: clip; /* Not `hidden`, which would stop the photo following the page. */
+  view-timeline: --photo-section;
+}
+
+.photo-section picture {
+  position: absolute; /* Out of the way of the words' layout. */
+  inset: 0;
+  overflow: clip;
+}
+
+/* Barely taller than the section. It can drift much further than that, because by then the
+   edge it leaves behind is off the screen. What is spare is for a phone's toolbar. */
+.photo-section img {
+  position: absolute;
+  top: -3%;
+  left: 0;
+  width: 100%;
+  height: 106%;
+  object-fit: cover;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .photo-section img {
+      animation: photo-section-drift linear both;
+      animation-timeline: --photo-section;
+      will-change: transform;
+    }
+  }
+}
+
+/* The section crosses its own height plus the screen's: one screen either side of the middle. */
+@keyframes photo-section-drift {
+  from { transform: translateY(calc(var(--lag) * -100svh)); }
+  to { transform: translateY(calc(var(--lag) * 100svh)); }
+}
+
+.photo-section h2,
+.photo-section-details {
+  position: relative;
+  transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out);
+}
+
+.photo-section h2 {
+  margin: 0;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.photo-section-details p {
+  max-width: min(24em, 35vw); /* Ends before the person. */
+  margin: 0 0 20px;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+/* What makes the words readable: a soft light or shadow over the photo, with no edge. */
+.photo-section picture::after {
+  position: absolute;
+  inset: 0;
+  content: '';
+}
+
+/* VisionCare, wide: light in the corner behind the paragraph, ending before the person. */
+.photo-section[data-photo='sign'] img {
+  object-position: 100% 50%;
+}
+
+.photo-section[data-photo='sign'] picture::after {
+  inset: 40% 56% 0 0;
+  background: linear-gradient(to top, rgb(255 255 255 / 0.8), rgb(255 255 255 / 0.74) 45%, rgb(255 255 255 / 0.4) 75%, rgb(255 255 255 / 0));
+  mask-image: linear-gradient(to right, #000 55%, rgb(0 0 0 / 0.5) 80%, transparent);
+}
+
+/* Kiddie Eyecare, wide: a dark, busy photo, so white words over a shadow down the left. */
+.photo-section[data-photo='floral'] {
+  color: var(--white);
+}
+
+.photo-section[data-photo='floral'] picture::after {
+  background: linear-gradient(to right, rgb(0 0 0 / 0.56), rgb(0 0 0 / 0.53) 25%, rgb(0 0 0 / 0.42) 38%, rgb(0 0 0 / 0.17) 54%, transparent 70%);
+}
+
+/* The eye test on About Us: the heading is on the pale wall, and the details are white over a
+   shadow at the foot, because the chair and the coat are there. */
+.photo-section[data-photo='exam'] {
+  --foot: linear-gradient(to top, rgb(0 0 0 / 0.72), rgb(0 0 0 / 0.58) 190px, rgb(0 0 0 / 0.24) 260px, transparent 340px);
+}
+
+.photo-section[data-photo='exam'] img {
+  object-position: 50% 35%; /* Keeps both faces in on wide screens. */
+}
+
+.photo-section[data-photo='exam'] picture::after {
+  background: var(--foot);
+}
+
+.photo-section[data-photo='exam'] .photo-section-details {
+  color: var(--white);
+}
+
+.photo-section[data-photo='exam'] .photo-section-details .button {
+  color: var(--button-text);
+  background: var(--white);
+}
+
+/* Wide and short, the heading would reach the doctor's hair, so the photo starts further right. */
+@media (min-aspect-ratio: 17 / 10) {
+  .photo-section[data-photo='exam'] img {
+    width: 112%;
+  }
+}
+
+/* A phone on its side has little height, so the text is smaller and wider. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .photo-section {
+    padding: 48px var(--gutter) 16px; /* Just clears the navbar. */
+    gap: 12px;
+  }
+
+  .photo-section-details p {
+    max-width: 44vw;
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+
+  .photo-section[data-photo='sign'] picture::after {
+    inset: 25% 46% 0 0;
+  }
+
+  .photo-section[data-photo='exam'] img {
+    object-position: 50% 5%; /* Lower, so the heading clears the chair. */
+  }
+
+  .photo-section[data-photo='exam'] {
+    --foot: linear-gradient(to top, rgb(0 0 0 / 0.76), rgb(0 0 0 / 0.62) 120px, rgb(0 0 0 / 0.26) 170px, transparent 220px);
+  }
+}
+
+/* Upright: the heading is at the top left, and the details are white, over a shadow at the
+   photo's foot. The user does not want them on a white background. */
+@media (orientation: portrait) {
+  .photo-section {
+    --words: 210px; /* About as tall as the details. */
+    --foot: linear-gradient(to top, rgb(0 0 0 / 0.78), rgb(0 0 0 / 0.64) var(--words), rgb(0 0 0 / 0.28) calc(var(--words) + 45px), transparent calc(var(--words) + 95px));
+    padding: 56px 20px 28px; /* Just clears the navbar. */
+  }
+
+  .photo-section-details {
+    color: var(--white);
+  }
+
+  .photo-section-details p {
+    max-width: 26em;
+  }
+
+  .photo-section .photo-section-details .button {
+    --button-fill: var(--blue-deep);
+    --button-fill-text: var(--white);
+    color: var(--button-text);
+    background: var(--white);
+  }
+
+  .photo-section[data-photo='sign'] img {
+    object-position: 92% 50%; /* Keeps the clinic's sign clear of the heading. */
+  }
+
+  .photo-section[data-photo='sign'] picture::after {
+    inset: 0;
+    background: var(--foot);
+    mask-image: none;
+  }
+
+  .photo-section[data-photo='exam'] {
+    --foot: linear-gradient(to top, rgb(0 0 0 / 0.78), rgb(0 0 0 / 0.64) 170px, rgb(0 0 0 / 0.28) 220px, transparent 270px);
+  }
+
+  .photo-section[data-photo='exam'] img {
+    object-position: 49% 50%; /* Both faces, with the clinic's sign clear of the heading. */
+  }
+
+  .photo-section[data-photo='floral'] picture::after {
+    background: var(--foot), linear-gradient(rgb(0 0 0 / 0.62), rgb(0 0 0 / 0.55) 110px, rgb(0 0 0 / 0.2) 190px, transparent 260px);
+  }
+}
+
+/* On the smallest phones the words are smaller, to stay below the face. */
+@media (orientation: portrait) and (max-height: 620px) {
+  .photo-section {
+    --words: 180px;
+    padding-bottom: 20px;
+  }
+
+  .photo-section-details p {
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+}
+
+/* The phone's VisionCare photo has the clinic's sign where the heading goes. So the photo sits
+   lower, and its wall carries on above it, in the wall's own colours, hiding the part cut off
+   at the top. */
+@media (orientation: portrait) and (max-width: 767px) {
+  .photo-section[data-photo='sign'] {
+    background: linear-gradient(to right, #d5d6da, #d8dade 20%, #d6d8dc 50%, #dbdce0 58%, #e3e4e7 65%, #dcdee2 75%, #d8dade 85%, #d1d3d7);
+  }
+
+  .photo-section[data-photo='sign'] picture {
+    mask-image: linear-gradient(transparent 106px, #000 126px);
+  }
+
+  .photo-section[data-photo='sign'] img {
+    top: 62px;
+    height: max(100% - 42px, 150vw);
+    object-position: 50% 50%;
+  }
+
+  /* The same for the eye test, whose photo has the sign there too. */
+  .photo-section[data-photo='exam'] {
+    background: linear-gradient(to right, #d7d7d9 20%, #dcdcde 30%, #dcdcdf 44%, #ededef 51%, #e4e4e6 68%, #e8e8ea);
+  }
+
+  .photo-section[data-photo='exam'] picture {
+    mask-image: linear-gradient(transparent 120px, #000 142px);
+  }
+
+  .photo-section[data-photo='exam'] img {
+    top: 62px;
+    height: max(100% - 42px, 150vw);
+    object-position: 51% 50%;
+  }
+}
+
+.photo-section:not([data-seen]) :is(h2, .photo-section-details) {
+  opacity: 0;
+  transform: translateY(64px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-section h2,
+  .photo-section-details,
+  .photo-section:not([data-seen]) :is(h2, .photo-section-details) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

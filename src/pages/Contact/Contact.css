@@ -1,0 +1,8 @@
+.contact-map {
+  display: block;
+  width: 100%;
+  height: clamp(360px, 60svh, 560px);
+  border: 1px solid var(--line);
+  border-radius: var(--corner);
+  background: var(--white);
+}

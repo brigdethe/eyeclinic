@@ -1,0 +1,153 @@
+.preloader {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  overflow: hidden;
+  background: var(--white);
+}
+
+/* Distances in em follow Haffer's own metrics: at line-height 1, the middle of
+   a lowercase letter sits 0.6em below the top of the line. */
+.preloader-wordmark {
+  --middle: 0.603em;
+  position: absolute;
+  top: calc(var(--eye-y) - var(--middle));
+  left: var(--left);
+  width: var(--width);
+  font-size: min(6vw, 12svh);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  opacity: 0;
+}
+
+[data-shown] .preloader-wordmark {
+  opacity: 1;
+  transition: opacity 0.35s ease-out;
+}
+
+@media (max-width: 767px) {
+  .preloader-wordmark {
+    font-size: min(10vw, 12svh);
+  }
+}
+
+/* In the logo's colours. The drawn eye stays black. */
+.preloader-line {
+  display: flex;
+  color: var(--logo-green);
+}
+
+/* Cancel the blank space Haffer leaves before the first e. */
+.preloader-line:last-child {
+  color: var(--logo-blue);
+  margin-left: -0.031em;
+}
+
+.preloader-dash {
+  flex: 1;
+  height: 0.07em;
+  margin-top: calc(var(--middle) - 0.035em);
+  background: currentColor;
+}
+
+.preloader-dash-left {
+  margin-right: 0.14em;
+  transform-origin: right;
+}
+
+.preloader-dash-right {
+  margin-left: 0.17em;
+  margin-right: -0.03em; /* Level with the y above, which overhangs its box. */
+  transform-origin: left;
+}
+
+[data-shown] .preloader-dash {
+  animation: preloader-draw 0.7s var(--ease-out) backwards;
+}
+
+.preloader-o {
+  position: relative;
+  color: var(--ink);
+  width: 0.54em;
+  height: 0.54em;
+  margin: calc(var(--middle) - 0.27em) -0.02em 0 0.085em;
+}
+
+[data-shown] .drawn-eye-iris {
+  animation: preloader-glance 2.6s 0.5s infinite;
+}
+
+/* While loading, the 3D eye waits unseen above the preloader, scaled to the O. */
+[data-phase='intro'] .eyeball,
+[data-phase='loading'] .eyeball {
+  opacity: 0;
+}
+
+[data-phase='intro'] .eyeball,
+[data-phase='loading'] .eyeball,
+[data-phase='swap'] .eyeball {
+  transform: scale(var(--o-scale));
+}
+
+/* Swap: the 3D eye replaces the drawn O in place, with the wordmark still up. */
+[data-phase='swap'] .eyeball {
+  transition: opacity 0.3s 0.2s ease-in-out;
+}
+
+[data-phase='swap'] .preloader-o,
+[data-phase='reveal'] .preloader-o {
+  opacity: 0;
+  transition: opacity 0.2s 0.35s ease-in-out;
+}
+
+/* Reveal: the text moves away and the 3D eye expands. The white cover clears
+   to the sky just before the headline moves out from the eye (see index.css). */
+[data-phase='reveal'] .preloader-exit-left,
+[data-phase='reveal'] .preloader-exit-right {
+  opacity: 0;
+  transform: translateX(-30vw);
+  transition: transform 0.5s cubic-bezier(0.6, 0, 0.9, 0.5), opacity 0.4s 0.1s ease-in;
+}
+
+[data-phase='reveal'] .preloader-exit-right {
+  transform: translateX(30vw);
+}
+
+[data-phase='reveal'] .eyeball {
+  transition: transform 0.75s 0.2s var(--ease-in-out);
+}
+
+[data-phase='reveal'] .preloader {
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.45s 0.12s ease-in-out;
+}
+
+@keyframes preloader-draw {
+  from { transform: scaleX(0); }
+}
+
+/* The iris narrows as it turns away. */
+@keyframes preloader-glance {
+  0%, 60%, 100% { transform: none; }
+  8%, 26% { transform: translateX(-14%) scaleX(0.94); }
+  36%, 52% { transform: translateX(14%) scaleX(0.94); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader-dash,
+  .preloader .drawn-eye * {
+    animation: none !important;
+  }
+
+  [data-phase='reveal'] .preloader-exit-left,
+  [data-phase='reveal'] .preloader-exit-right {
+    transform: none;
+  }
+
+  [data-phase='reveal'] .eyeball {
+    transition: transform 0s 0.6s;
+  }
+}

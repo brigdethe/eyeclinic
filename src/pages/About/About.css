@@ -1,0 +1,35 @@
+/* The mission is the first section's heading, set as large as the home page's statement and
+   centred under the eye, with room around it. */
+.page-section:has(.about-mission) {
+  padding-block: clamp(56px, 8vw, 136px) clamp(72px, 10vw, 168px);
+}
+
+.page-section-header h2:has(.about-mission) {
+  max-width: none;
+}
+
+.about-mission {
+  display: block;
+  margin-inline: auto;
+}
+
+/* What the mission means for the visitor, in the site's usual text size. */
+.page-section-header h2:has(.about-mission) + p {
+  max-width: 38em;
+  margin: clamp(20px, 2.2vw, 32px) auto 0;
+  text-align: center;
+}
+
+/* The statement's own size on phones is that of a heading, and this one is short. */
+@media (max-width: 767px) {
+  .about-mission {
+    font-size: min(10vw, 6svh);
+    text-wrap: balance;
+  }
+}
+
+/* The last block brings its own heading, so it only needs a section's spacing, and enough under
+   it to keep the card on the white, clear of the deeper blue. */
+.about-reception {
+  padding: clamp(56px, 7vw, 120px) var(--gutter) clamp(96px, 12vw, 200px);
+}

@@ -1,0 +1,51 @@
+/* Shutting: the open eye flattens to a line, and the line drops into the shut lid. Opening
+   runs the same way back. */
+.eye-toggle {
+  --half: 0.18s;
+  position: relative;
+  display: block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+
+.eye-toggle-open,
+.eye-toggle-shut {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.eye-toggle-open {
+  transition: transform var(--half) var(--half) ease-out, opacity 0s var(--half);
+}
+
+.eye-toggle-shut {
+  opacity: 0;
+  transform: scaleY(0.06);
+  transition: transform var(--half) ease-in, opacity 0s var(--half);
+}
+
+.eye-toggle[data-shut] .eye-toggle-open {
+  opacity: 0;
+  transform: scaleY(0.06);
+  transition: transform var(--half) ease-in, opacity 0s var(--half);
+}
+
+.eye-toggle[data-shut] .eye-toggle-shut {
+  opacity: 1;
+  transform: none;
+  transition: transform 0.28s var(--half) var(--ease-out), opacity 0s var(--half);
+}
+
+/* Looks left, touching the outline. */
+.eye-toggle .drawn-eye-iris {
+  transform: translateX(-18%) scaleX(0.94);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eye-toggle > * {
+    transition: none !important;
+  }
+}

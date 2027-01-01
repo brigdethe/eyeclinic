@@ -1,0 +1,129 @@
+/* Rows with thin lines between. Any block it sits in sets the space above it. */
+.accordion {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(20px, 1.9vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  list-style: none;
+}
+
+.accordion > li {
+  border-top: 1px solid var(--line);
+}
+
+.accordion > li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.accordion h3 {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+/* The whole row is the button. */
+.accordion button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 0.6em;
+  width: 100%;
+  padding: 1.05em 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  text-wrap: balance;
+  cursor: pointer;
+}
+
+.accordion button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.accordion .eye-toggle {
+  width: 24px;
+  height: 24px;
+}
+
+/* Comes into focus with its words. */
+.accordion .focus-mark {
+  opacity: var(--focus, 0);
+}
+
+/* Opens to the height of its words. This is the one place height is animated. */
+.accordion-details {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition: grid-template-rows 0.7s var(--ease-soft), opacity 0.3s var(--ease-soft), visibility 0s 0.7s;
+}
+
+.accordion-details[data-open] {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  opacity: 1;
+  transition: grid-template-rows 0.7s var(--ease-soft), opacity 0.6s 0.15s var(--ease-soft);
+}
+
+.accordion-details > p,
+.accordion-content {
+  max-width: 34em;
+  margin: 0;
+  overflow: hidden;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  text-wrap: pretty;
+}
+
+.accordion-details > p::after,
+.accordion-content::after {
+  display: block;
+  height: 1.7em;
+  content: '';
+}
+
+.accordion-heading {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.accordion-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  opacity: 0.75;
+}
+
+.accordion-details a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.accordion-details a:hover {
+  opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accordion .focus-mark {
+    --focus: 1 !important;
+  }
+
+  .accordion-details,
+  .accordion-details[data-open] {
+    transition: none;
+  }
+}

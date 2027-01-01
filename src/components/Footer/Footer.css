@@ -1,0 +1,169 @@
+/* The end of the prefooter's sky shows behind the top, so this has no background of its own. */
+.footer {
+  position: relative;
+  padding: clamp(20px, 2.5vw, 32px) var(--gutter) 24px;
+}
+
+/* The links stay beside the call button at every size. */
+.footer-top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 20px;
+}
+
+.footer-call {
+  align-self: start;
+  justify-self: start;
+}
+
+/* As many columns as fit. */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 28px 12px;
+}
+
+@media (min-width: 768px) {
+  .footer-links {
+    grid-template-columns: repeat(2, 200px);
+    justify-content: end;
+  }
+}
+
+.footer h2 {
+  margin: 0 0 8px;
+  color: color-mix(in srgb, var(--ink) 80%, transparent);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.footer ul {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  list-style: none;
+}
+
+.footer li {
+  padding: 5px 0;
+}
+
+/* In a list of links the lines under them would only be noise. The padding makes each one
+   easy to press. */
+.footer li a {
+  display: inline-block;
+  margin: -5px 0;
+  padding: 5px 0;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.4s var(--ease-soft);
+}
+
+.footer li a:hover {
+  opacity: 0.6;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+
+/* Rises into place from behind its own bottom edge. */
+.footer-name {
+  margin-top: clamp(40px, 5.5vw, 88px);
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+/* The lines are 4.442em wide, from the K's left edge to the Y's right one, so this fills the
+   page at any size. The other distances in em follow Haffer's own metrics. */
+.footer-name-lines {
+  padding-block: 0.03em 0.02em; /* The arcs reach above the letters as they turn. */
+  font-size: calc(100cqw / 4.442);
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  transition: transform 1.1s var(--ease-out);
+}
+
+.footer-name:not([data-seen]) .footer-name-lines {
+  transform: translateY(100%);
+}
+
+.footer-kountry {
+  display: flex;
+  margin-left: -0.078em; /* The blank space before a K. */
+  color: var(--logo-green);
+  line-height: 0.8;
+}
+
+/* The eye is the size it has in the logo. The arcs are four fifths of theirs, which makes them
+   as tall as the capitals and close to the eye. */
+.footer-eye {
+  --eye-size: calc(0.494em / 0.901); /* The eye spans 90.1% of its canvas. */
+  position: relative;
+  width: 0.814em;
+  height: 0.686em;
+  margin: 0.057em 0.007em 0 0.075em;
+}
+
+.footer-eye-static {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-arcs svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: 49% 50%; /* The middle of the eye. LogoArcs.jsx turns them. */
+}
+
+.footer-eye .eyeball {
+  position: absolute;
+  top: calc(50% - var(--eye-size) / 2);
+  left: calc(49% - var(--eye-size) / 2);
+}
+
+/* Under UNTRY, from edge to edge. */
+.footer-eyecare {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.1em 0 0 1.488em;
+  color: var(--logo-blue);
+  line-height: 0.8;
+}
+
+.footer-eyecare span {
+  font-size: 0.3em;
+  letter-spacing: 0;
+}
+
+.footer-eyecare span:first-child {
+  margin-left: -0.078em;
+}
+
+.footer-eyecare span:last-child {
+  margin-right: -0.01em;
+}
+
+.footer-copyright {
+  margin: 16px 0 0;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-name-lines,
+  .footer-name:not([data-seen]) .footer-name-lines {
+    transform: none;
+    transition: none;
+  }
+}

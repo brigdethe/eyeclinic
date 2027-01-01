@@ -1,0 +1,215 @@
+/* What the clinic offers, as a row of photo cards to swipe or step through. */
+.services {
+  position: relative;
+  z-index: 1; /* Above the sky, which reaches in behind it. */
+  /* The docked eye hangs two thirds of its 90% into the section; the heading clears it. */
+  padding-top: calc(var(--eye-size) * 0.6 + clamp(40px, 5vw, 80px));
+  padding-bottom: clamp(40px, 5vw, 72px);
+}
+
+.services-header {
+  padding: 0 var(--gutter);
+}
+
+/* Further down a page there is no eye to clear. */
+.page-body > .services:not(:first-child) {
+  padding-top: clamp(56px, 7vw, 120px);
+}
+
+.services h2 {
+  margin: 0;
+  font-size: var(--heading);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.services-intro {
+  max-width: 30em;
+  margin: 20px 0 0;
+  font-size: 18px;
+  text-wrap: pretty;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+/* One at each edge, under the cards. */
+.services-steps {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding: 0 var(--gutter);
+}
+
+/* Runs to both edges of the screen, and starts and stops level with the heading. */
+.services-cards {
+  --card: clamp(280px, 31vw, 460px);
+  display: flex;
+  gap: 16px;
+  margin: 48px 0 0;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: var(--gutter);
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.services-cards::-webkit-scrollbar {
+  display: none;
+}
+
+.services-cards li {
+  flex: none;
+  width: var(--card);
+  scroll-snap-align: start;
+}
+
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: clamp(320px, calc(var(--card) * 1.4), 88svh);
+  padding: clamp(20px, 2.2vw, 32px);
+  overflow: hidden;
+  border-radius: var(--corner);
+  color: var(--white);
+  background: var(--ink);
+  text-decoration: none;
+}
+
+.service-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.9s var(--ease-soft);
+}
+
+/* Neutral shade at the top and bottom only, where the words are. The middle of the photo
+   is untouched. */
+.service-card::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(
+    rgb(0 0 0 / 0.62),
+    rgb(0 0 0 / 0.46) 18%,
+    rgb(0 0 0 / 0) 42%,
+    rgb(0 0 0 / 0) 50%,
+    rgb(0 0 0 / 0.56) 74%,
+    rgb(0 0 0 / 0.78)
+  );
+  content: '';
+}
+
+.service-card > :not(img) {
+  position: relative;
+  z-index: 2;
+}
+
+.service-card h3 {
+  margin: 0;
+  font-size: clamp(26px, 2.4vw, 36px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.service-card-end {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: auto;
+}
+
+.service-card p {
+  max-width: 17em;
+  margin: 0;
+  text-wrap: balance;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.service-card .button {
+  flex: none;
+}
+
+.service-card:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .service-card:hover img {
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 767px) {
+  .services-intro {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+
+  .services-cards {
+    --card: min(78vw, 320px);
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .services-steps {
+    margin-top: 24px;
+  }
+}
+
+/* Room for all four side by side, so the arrows are not needed. */
+@media (min-width: 1700px) {
+  .services-cards {
+    --card: calc((100vw - 112px) / 4);
+  }
+}
+
+/* Three cards share the row from tablets on, so they need no arrows either. */
+@media (min-width: 900px) {
+  .services-cards li:first-child:nth-last-child(3),
+  .services-cards li:first-child:nth-last-child(3) ~ li {
+    width: calc((100% - 32px) / 3);
+  }
+}
+
+/* On arrival the heading rises and the cards glide in from the right, one after another.
+   The cards move inside their list items, which must stay still or the row snaps after them. */
+.services:not([data-seen]) :is(.services-header, .services-steps, .service-card) {
+  opacity: 0;
+}
+
+.services:not([data-seen]) .services-header {
+  transform: translateY(40px);
+}
+
+.services:not([data-seen]) .service-card {
+  transform: translateX(120px);
+}
+
+.services-header,
+.services-steps,
+.service-card {
+  transition: opacity 0.9s var(--delay, 0s) var(--ease-out), transform 0.9s var(--delay, 0s) var(--ease-out);
+}
+
+.service-card {
+  --delay: calc(0.1s + var(--i) * 0.09s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .services :is(.services-header, .service-card, img) {
+    transform: none !important;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "presets": {
+    "402x690": {
+      "viewport": {
+        "width": 402,
+        "height": 690
+      },
+      "textSize": 16,
+      "eyeScale": 0.85,
+      "spacing": -17,
+      "updatedAt": "2026-12-30T04:22:57.930Z"
+    },
+    "1277x859": {
+      "viewport": {
+        "width": 1277,
+        "height": 859
+      },
+      "textSize": 16,
+      "eyeScale": 0.8,
+      "spacing": -21,
+      "source": "Desktop controller values verified before the shared save endpoint was added"
+    }
+  }
+}

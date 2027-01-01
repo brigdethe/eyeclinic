@@ -1,0 +1,171 @@
+@import '../Hero/Hero.css';
+
+/* The headline's size on every page but the home page, whose own is in index.css. The eye keeps
+   the size it has there. The limits fit the longest line, "prescription lenses", and on
+   upright screens the longest piece, "Appointments". */
+main[data-page] {
+  --eye-size: calc(min(13.5vw, 21.3svh) * 1.5);
+  --text-size: min(10vw, 17svh);
+}
+
+@media (orientation: portrait) {
+  main[data-page] {
+    --eye-size: calc(min(19.6vw, 16svh) * 1.75);
+    --text-size: min(14.6vw, 11.5svh);
+  }
+}
+
+/* The home page's hero in one screen. The words are centred in the room above the eye. */
+.page-hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: max(100svh, var(--screen, 0px)); /* PageHero.jsx sets `--screen` on phones. */
+  padding: 56px 4.5vw calc(var(--eye-size) * 0.35 + 24px);
+  color: var(--white);
+}
+
+.page-hero .sky-green {
+  background: var(--green-sky-page);
+}
+
+/* Every other page has a blue sky instead, with the words on its white buttons in deep blue. */
+[data-page='blue'] .page-hero .sky-green {
+  background: var(--blue-sky-page);
+}
+
+:root:has(main[data-page='blue']) {
+  --button-text: var(--blue-deep);
+}
+
+/* Taller than the hero, to let them swing out below its corner. */
+.page-hero .hero-waves {
+  height: 145svh;
+}
+
+.page-hero-words {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  text-align: center;
+}
+
+.page-hero-words p {
+  max-width: 34em;
+  margin: min(28px, 3.4svh) 0 0;
+  font-size: clamp(17px, min(1.6vw, 2.9svh), 24px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.page-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: min(32px, 4svh);
+}
+
+.page-hero .button:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+/* Stacked on upright phones, as on the home page. */
+@media (max-width: 767px) and (orientation: portrait) {
+  .page-hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page-hero-buttons .button::after {
+    inset: -4px -12px;
+  }
+}
+
+/* A third of it above the border and two thirds below, as where the home page's eye docks. */
+.page-hero-eye {
+  position: absolute;
+  z-index: 3; /* Above the next section. */
+  top: calc(100% - var(--eye-size) * 0.35);
+  left: calc(50% - var(--eye-size) / 2);
+  width: var(--eye-size);
+  height: var(--eye-size);
+  pointer-events: none;
+}
+
+/* It expands into place once it has loaded, as the home page's does. */
+.page-hero-eye .eyeball {
+  transition: transform 0.9s var(--ease-in-out);
+}
+
+.page-hero-eye:not([data-ready]) .eyeball {
+  transform: scale(0);
+}
+
+/* The glasses in its place on the Eyewear page, docked the same way: a third above the border.
+   They are about 0.27 of their width tall, in a box 0.3 of it. */
+main[data-page] {
+  --glasses: min(var(--eye-size) * 3.7, 100vw - var(--gutter)); /* Big, as the user asked, but whole on phones. */
+}
+
+.page-hero-glasses {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% - var(--glasses) * 0.0964);
+  left: calc(50% - var(--glasses) / 2);
+  width: var(--glasses);
+  pointer-events: none;
+  transition: opacity 0.9s 0.3s var(--ease-out), transform 1.1s 0.3s var(--ease-out);
+}
+
+.page-hero-glasses:not([data-ready]) {
+  opacity: 0;
+  transform: translateY(40%);
+}
+
+/* The words follow the headline up into place. */
+.page-hero-words :is(p, .page-hero-buttons) {
+  transition: opacity 0.9s var(--after) var(--ease-out), transform 0.9s var(--after) var(--ease-out);
+}
+
+.page-hero-words p {
+  --after: 0.4s;
+}
+
+.page-hero-buttons {
+  --after: 0.52s;
+}
+
+main[data-page][data-phase='swap'] .page-hero-words :is(p, .page-hero-buttons) {
+  opacity: 0;
+  transform: translateY(32px);
+}
+
+/* A phone on its side has little height. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .page-hero {
+    padding-top: 44px;
+    padding-bottom: calc(var(--eye-size) * 0.35 + 12px);
+  }
+
+  .page-hero-words p {
+    max-width: 44em;
+    margin-top: 8px;
+    font-size: 15px;
+  }
+
+  .page-hero-buttons {
+    margin-top: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-hero-words :is(p, .page-hero-buttons),
+  .page-hero-eye .eyeball,
+  .page-hero-glasses {
+    transform: none !important;
+    transition: opacity 0.6s;
+  }
+}
